@@ -47,3 +47,6 @@ frontend.stderr.log
 # OS files
 .DS_Store
 Thumbs.db
+
+# data set
+raw_datasets/
