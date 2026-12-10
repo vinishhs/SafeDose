@@ -119,7 +119,7 @@
     "age": 30,
     "gender": "male",
     "expected": {
-      "safety": "safe",
+      "safety": "unknown",
       "dosage_issue_count": 0
     }
   },
@@ -132,14 +132,14 @@
     "gender": "male"
   },
   {
-    "name": "Missing Frequency Only — Defaults to Once Daily",
+    "name": "Missing Frequency Only — Requires Review",
     "prescription": "prescribe paracetamol 500mg",
     "allergies": [],
     "current_medications": [],
     "age": 30,
     "gender": "male",
     "expected": {
-      "safety": "safe",
+      "safety": "unknown",
       "dosage_issue_count": 0
     }
   }

@@ -1,4 +1,5 @@
 import re
+from functools import lru_cache
 from difflib import get_close_matches
 from typing import Dict, Iterable, List, Optional, Set
 
@@ -24,6 +25,8 @@ ALIASES = {
     "atorva": "atorvastatin",
     "clarithro": "clarithromycin",
 }
+_STRENGTH = re.compile(r"\b\d+(?:\.\d+)?\s*(?:mcg|ug|mg|g|ml|l|iu)\b", re.IGNORECASE)
+_FORMS = re.compile(r"\b(?:tablets?|tabs?|capsules?|caps?|syrups?|injections?|injs?|drops?)\b", re.IGNORECASE)
 
 
 def _clean_name(name: str) -> str:
@@ -32,6 +35,7 @@ def _clean_name(name: str) -> str:
     return cleaned
 
 
+@lru_cache(maxsize=1)
 def _dataset_drugs() -> Set[str]:
     drugs: Set[str] = set()
 
@@ -55,6 +59,7 @@ def _dataset_drugs() -> Set[str]:
     return {_clean_name(drug) for drug in drugs if _clean_name(drug)}
 
 
+@lru_cache(maxsize=1)
 def _brand_to_generic() -> Dict[str, str]:
     mapping = load_dosage_rules().get("_brand_to_generic", {})
     if not isinstance(mapping, dict):
@@ -62,6 +67,23 @@ def _brand_to_generic() -> Dict[str, str]:
     brand_map = {_clean_name(brand): _clean_name(generic) for brand, generic in mapping.items()}
     brand_map.update(ALIASES)
     return brand_map
+
+
+def _strip_strength_and_form(name: str) -> str:
+    cleaned = _STRENGTH.sub(" ", name)
+    cleaned = re.sub(r"\b\d+(?:\.\d+)?(?=\s+(?:tablet|tab|capsule|cap|syrup|injection|inj|drops?)\b)", " ", cleaned,
+                     flags=re.IGNORECASE)
+    return re.sub(r"\s+", " ", _FORMS.sub(" ", cleaned)).strip()
+
+
+@lru_cache(maxsize=1)
+def _brand_variants() -> Dict[str, str]:
+    candidates: Dict[str, Set[str]] = {}
+    for brand, generic in _brand_to_generic().items():
+        variant = _strip_strength_and_form(brand)
+        if variant and variant != brand:
+            candidates.setdefault(variant, set()).add(generic)
+    return {variant: next(iter(generics)) for variant, generics in candidates.items() if len(generics) == 1}
 
 
 def normalize_drug(name: str) -> str:
@@ -72,6 +94,13 @@ def normalize_drug(name: str) -> str:
     brand_map = _brand_to_generic()
     if cleaned in brand_map:
         return brand_map[cleaned]
+    stripped = _strip_strength_and_form(cleaned)
+    if stripped != cleaned:
+        if stripped in brand_map:
+            return brand_map[stripped]
+        variant = _brand_variants().get(stripped)
+        if variant:
+            return variant
 
     known_drugs = _dataset_drugs()
     if cleaned in known_drugs:
@@ -95,6 +124,7 @@ def normalize_drug(name: str) -> str:
     return UNKNOWN
 
 
+@lru_cache(maxsize=1)
 def known_terms() -> Dict[str, str]:
     terms = {drug: drug for drug in _dataset_drugs()}
     terms.update(_brand_to_generic())

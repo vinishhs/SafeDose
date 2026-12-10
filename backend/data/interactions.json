@@ -1,170 +1,1473 @@
 {
   "alcohol|metformin": {
-    "severity": "high",
-    "mechanism": "additive effect on lactate metabolism and inhibition of gluconeogenesis by alcohol",
     "effect": "increased risk of lactic acidosis and hypoglycemia",
+    "mechanism": "additive effect on lactate metabolism and inhibition of gluconeogenesis by alcohol",
     "recommendation": "avoid excessive alcohol consumption while taking metformin",
+    "severity": "high",
     "source_id": "interactions.json"
+  },
+  "allopurinol|theophylline": {
+    "effect": "Theophylline Clinical Impact Concomitant use of allopurinol doses greater than or equal to 600 mg/day may decrease the clearance of theophylline Intervention Monitor and adjust theophylline doses as reflected in the prescribing information.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:029f0e4f5c5426a6,06241440f2b53721,07618e6f678e0655,0c1f742caacd1ae4,140f67e0fe3e8bbd,145f334032efa883,1a4446af4943a5f1,1ad724757da854e0,1c9e41c6c12c82cb,1ecaf1bb6b9983bb,2aae2db5fed5d297,3156e7bd345c7472,322f153e16511c5f,34550ce269483714,363dca1c48ba04f8,3780ef952650568c,3887971bee4f0886,3a659b0c78e67689,3a890b953fd65c6f,3ef183f528e4b3d3,40cbcea4bbe0254b,424fc017f787b257,42caa10c6972ff19,43d923f30b97e538,488b65a92fa095f0,4d5859dd2aaa5099,4f61136c82716886,4f93c6e3312bdc60,549a397854da9496,5b8db7dc088dbdc2,5d936e4bfc1a0ab4,5ebd29a1faadd79c,5f97df43b98123a9,603dce8a6a9e94f6,64fe8930db29b266,6553fb40be5023d0,660b0c4545a7c357,669d5c91e8589d66,66ff5e8df78a2d8c,69e5bde8990607f2,6a5b26aac9d849c8,6ac23698279316de,6cd85c3de9efe973,6ea64abd5405179b,709cf7860907327d,70a6916aa52783e7,70c8d967a20bb424,70f5d834252afb7c,70f765dbd0ef240f,769294533e5cfcd8,77fb732326897637,78820b4ec9394bac,82085291c7cc928e,83a1d16026aaac7a,83f99b527d886dd4,8cc68ca8c94970ff,8ea75005196394da,92299e47b9956119,9547b5ea5a1811c2,a3de792795fe4d91,a774979d33f0df87,ab91e3ed2df32d8c,b145ab070bbdd69a,b166c13490ecc138,b4aa3f15e9a681a9,babc9656918ed1bb,bc04b7c2c336bd2e,be466593f99046a4,cca979e446840325,cdf324dae907e2c2,d7f5590dcb0e9067,d969fef8e0324302,da220ca9c5938e48,db775d1739c705c8,dcb0d184ce5526c2,e1c25a4609f5c9b3,e21b0808414cf97d,e475cebf59210b3f,e4b3e20b43eea622,e7296f40e189e238,e86a0a16eab90365,ecba526f8fed9d8b,eeaed6911b7e1b16,ef7b196f32124fc9,eff2b192f961837e,eff8ccb70be530d7,f3041c58ebf175f4,f836a4bdf6949129,fb1d6807e2b03f7e,fe03188628e3ea8f,fe45c022245b9ffa,ffbc861e065d69ad"
+  },
+  "alprazolam|fluoxetine": {
+    "effect": "Do not use thioridazine within 5 weeks of discontinuing fluoxetine ( 4 , 7.9 ) Drugs Metabolized by CYP2D6: Fluoxetine is a potent inhibitor of CYP2D6 enzyme pathway ( 7.9 ) Tricyclic Antidepressants (TCAs): Monitor TCA levels during coadministration with fluoxetine or when fluoxetine has been recently discontinued ( 7.9 ) CNS Acting Drugs: Caution should be used when taken in combination with other centrally acting drugs ( 7.2 ) Benzodiazepines: Diazepam - increased t½, alprazolam – further psychomotor performance decrement due to increased levels ( 7.9 ) Antipsycotics: Potential for elevation of haloperidol and clozapine levels ( 7.9 ) Anticonvulsants: Potential for elevated phenytoin and carbamazepine levels and clinical anticonvulsant toxicity ( 7.9 ) Serotonergic Drugs: Potential for Serotonin Syndrome ( 5.2 , 7.3 )",
+    "mechanism": "DDI source label: avoid_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_bleeding_risk",
+        "avoid_qt_prolongation",
+        "avoid_serotonin_syndrome",
+        "increase_bleeding_risk",
+        "increase_serotonin_syndrome"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:3d1044b523b7201d,50d630235750e551,67ff153272dad2ee,91916811eae622d6,942d3898ff83865c,aa4d459682198f70,ac636bfea8c29cc2,bfa4ccee178763ea,e5aaa2e9bbbf90ef,f5de54e7438361db,fe89644246140360"
+  },
+  "amlodipine|hydrochlorothiazide": {
+    "effect": "( 7 ) Dual inhibition of the rennin-angiotensin system: Increased risk of renal impairment, hypotension and hyperkalemia ( 7 ) Valsartan No clinically significant pharmacokinetic interactions were observed when valsartan was coadministered with amlodipine, atenolol, cimetidine, digoxin, furosemide, glyburide, hydrochlorothiazide, or indomethacin.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure",
+        "increase_hyperkalemia",
+        "increase_hypotension"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:03d9a7cc201cd1a4,0e9dd6f749b9b235,2eda852158825b85,35a8a0e85fd54615,48c6c81584a6a30a,85d6bc29785ac93d,a344e5cd8aef049d,a8ed744a7bb52c70,a96c3724eef52e41,adfbbf25e4e38d57,b738de5cbe7a1a3b,c3b5f99fe4c39454,e1856d02b4b82157,f1b730a6e2126455,fd3efcd4420ea106"
+  },
+  "amlodipine|simvastatin": {
+    "effect": "If simvastatin is coadministered with amlodipine, do not exceed doses greater than 20 mg daily of simvastatin ( 7 ) Non-Steroidal Anti-Inflammatory Drug (NSAID) use may lead to increased risk of renal impairment and loss of anti-hypertensive effect ( 7 ) Dual inhibition of the renin-angiotensin system: Increased risk of renal impairment, hypotension, and hyperkalemia ( 7 ) Lithium: Increases in serum lithium level and lithium toxicity ( 7 )",
+    "mechanism": "DDI source label: avoid_hyperkalemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_hyperkalemia",
+        "avoid_hypotension",
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:040ebd637cb09fe6,35680891ecdbb11e,455602f1e70eebe9,890a63d1fc53dd88,90fe29ec4086a16d,955982d3fb0ab6cc,a44000b26b84faaa,ab644127c6bbb285,b343d2ff4cfe80a6,b702a6dd1d1b071f,f4e42525b53b085e"
+  },
+  "amoxicillin|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:8bd46293ddc1fda5"
   },
   "apixaban|aspirin": {
-    "severity": "high",
-    "mechanism": "additive antiplatelet and anticoagulant effects",
     "effect": "significantly increased risk of major gastrointestinal and systemic bleeding",
+    "mechanism": "additive antiplatelet and anticoagulant effects",
     "recommendation": "avoid combination unless specifically indicated; monitor for signs of bleeding",
+    "severity": "high",
     "source_id": "interactions.json"
+  },
+  "apixaban|clopidogrel": {
+    "effect": "APPRAISE-2, a placebo-controlled clinical trial of apixaban in high-risk, post-acute coronary syndrome patients treated with aspirin or the combination of aspirin and clopidogrel, was terminated early due to a higher rate of bleeding with apixaban compared to placebo.",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:226c6d8f9f586ac5,4d0c07b708b10267,b69f9aa8a4718c8b,f2a0e688395341ad"
   },
   "apixaban|ibuprofen": {
-    "severity": "high",
-    "mechanism": "additive anticoagulant effect and NSAID-induced platelet dysfunction with gastric mucosal injury",
     "effect": "significantly increased risk of gastrointestinal bleeding",
+    "mechanism": "additive anticoagulant effect and NSAID-induced platelet dysfunction with gastric mucosal injury",
     "recommendation": "avoid concurrent use of NSAIDs; use paracetamol for pain relief if appropriate",
+    "severity": "high",
     "source_id": "interactions.json"
+  },
+  "apixaban|phenytoin": {
+    "effect": "Avoid concomitant use of ELIQUIS with combined P-gp and strong CYP3A4 inducers (e.g., rifampin, carbamazepine, phenytoin, St. John’s wort) because such drugs will decrease exposure to apixaban [see Clinical Pharmacology (12.3) ] .",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure",
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:05afe07b4e78967a,17dcbfc51ce00814,1f1137eb3a7ab774,27999f9955048f23,294588a40f679d80,362dd4bf172d3558,369813a8d3501484,3ed216af210e4e76,4c12d8b2f0eb327b,56686df0747f85cc,5f519660274bf3e1,5f724cf92c6e27a6,69b9cd3425b5956f,6b5a1a6a48a746b9,7bee175d573582de,7c597dc064741a21,89ec0e9e87364e55,8a930f810994da1f,ce296a7b5f45ce93,d9e48cc8549deace,df8b68a517b95949,e9fa63800302cbb8,eaf60f4866c80364,ee50c716836fb5dd,f078605738d0b611,f962d7d5099f8683"
+  },
+  "apixaban|warfarin": {
+    "effect": "In ARISTOTLE, concomitant use of aspirin increased the bleeding risk on apixaban from 1.8% per year to 3.4% per year and concomitant use of aspirin and warfarin increased the bleeding risk from 2.7% per year to 4.6% per year.",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:b9266752ee76b486,d4107c8221010248,dbe1ad33371579df"
   },
   "aspirin|ibuprofen": {
-    "severity": "moderate",
-    "mechanism": "competitive COX-1 inhibition by ibuprofen blocks aspirin binding",
     "effect": "reduced cardioprotective effect of low-dose aspirin and increased GI side effects",
+    "mechanism": "competitive COX-1 inhibition by ibuprofen blocks aspirin binding",
     "recommendation": "take aspirin at least 30 minutes before or 8 hours after ibuprofen",
+    "severity": "moderate",
     "source_id": "interactions.json"
   },
-  "aspirin|rivaroxaban": {
+  "aspirin|methotrexate": {
+    "effect": "Acetazolamide, methazolamide Methotrexate Clinical Impact: Aspirin may enhance the toxicity of methotrexate by displacing it from its plasma protein binding sites and/or reducing its renal clearance.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
     "severity": "high",
-    "mechanism": "additive antiplatelet and anticoagulant effects",
+    "source_id": "DDI_2026:0ce1df99cd505b14,0f2c668e3614054f,390e5f061bd05e80,77f90967d99aaa1a,a12d095c08bbc8de,fcd31e348516d5fc"
+  },
+  "aspirin|omeprazole": {
+    "effect": "Intervention: Monitor blood pressure as needed in patients taking ASPIRIN AND OMEPRAZOLE DELAYED-RELEASE TABLETSA concomitantly with beta blockers for hypertension.",
+    "mechanism": "DDI source label: hypertension",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "hypertension"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:d5cda7e0425dc5bd"
+  },
+  "aspirin|phenytoin": {
+    "effect": "Examples: Phenytoin, valproic acid Nonsteroidal Anti-inflammatory Drugs (NSAIDs) Clinical Impact: Concurrent use with aspirin may increase the risk of bleeding or lead to decreased renal function.",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk",
+        "increase_respiratory_depression"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:376715afe207c15f,3b3eb9321276845e,3f4f3ce5c8c78d45,debb0afbf434d650,e85b4bcc93abd6f6"
+  },
+  "aspirin|rivaroxaban": {
     "effect": "significantly increased risk of major gastrointestinal and systemic bleeding",
+    "mechanism": "additive antiplatelet and anticoagulant effects",
     "recommendation": "avoid combination unless specifically indicated; monitor for bleeding",
+    "severity": "high",
     "source_id": "interactions.json"
   },
   "aspirin|warfarin": {
-    "severity": "high",
-    "mechanism": "additive antiplatelet effect, anticoagulant effect, and direct gastric mucosal injury",
     "effect": "major increase in gastrointestinal and systemic bleeding risk",
+    "mechanism": "additive antiplatelet effect, anticoagulant effect, and direct gastric mucosal injury",
     "recommendation": "avoid concurrent use unless clinically indicated (e.g. mechanical valve); monitor INR closely",
+    "severity": "high",
     "source_id": "interactions.json"
+  },
+  "atenolol|hydrochlorothiazide": {
+    "effect": "( 7 ) Dual inhibition of the rennin-angiotensin system: Increased risk of renal impairment, hypotension and hyperkalemia ( 7 ) Valsartan No clinically significant pharmacokinetic interactions were observed when valsartan was coadministered with amlodipine, atenolol, cimetidine, digoxin, furosemide, glyburide, hydrochlorothiazide, or indomethacin.",
+    "mechanism": "DDI source label: increase_hyperkalemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_hyperkalemia",
+        "increase_hypotension"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:80c9b50fdef9dd40,a02e01d84cf5b23f"
+  },
+  "atenolol|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:6db7f52ebccceb33"
   },
   "atorvastatin|clarithromycin": {
-    "severity": "high",
-    "mechanism": "CYP3A4 inhibition by clarithromycin leading to increased atorvastatin concentration",
     "effect": "increased statin levels leading to muscle toxicity and potential rhabdomyolysis",
+    "mechanism": "CYP3A4 inhibition by clarithromycin leading to increased atorvastatin concentration",
     "recommendation": "avoid combination; temporarily hold atorvastatin or use alternative antibiotic",
+    "severity": "high",
     "source_id": "interactions.json"
+  },
+  "atorvastatin|fenofibrate": {
+    "effect": "Effects of Fenofibrate Co-Administration on Systemic Exposure of Other Drugs Dosage Regimen of Fenofibrate* Dosage Regimen of Co- Administered Drug Change in Co-Administered Drug Exposure Analyte AUC Cmax Lipid-lowering agents Fenofibrate 160 mg 1 once daily for 10 days Atorvastatin, 20 mg once daily for 10 days Atorvastatin ↓17% 0% Fenofibrate 3 x 67 mg 2 as a single dose Pravastatin, 40 mg as a single dose Pravastatin ↑13% ↑13% 3α-Hydroxyl-iso- pravastatin ↑26% ↑29%",
+    "mechanism": "DDI source label: drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:2f27c40626a31463,3c460c22f62995ca,a3f3547b17090a40,b25a6e79636accaf,c2d598ba78672e22,e32547feb7f9db4d,eee1e186f9b362a4,f733c05338c11380"
+  },
+  "azithromycin|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:d4b743938b56cf68"
+  },
+  "azithromycin|warfarin": {
+    "effect": "7.2 Warfarin Spontaneous postmarketing reports suggest that concomitant administration of azithromycin may potentiate the effects of oral anticoagulants such as warfarin, although the prothrombin time was not affected in the dedicated drug interaction study with azithromycin and warfarin.",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:00bcfffc03916a39,010a90ea10d577be,01d8ca72b53bee39,021e0fc8a1b672ff,04ec14372de19742,0614f4d3df32e1f6,088a71442f39e146,0970c47990457085,09741f5ed22b12da,09b0031d56a8cef3,0beadf47e15db4f1,0e8ff9bfa83b421c,0e9f65d0a086cea1,103363dffbf10910,1119435fc46858ef,11a44f20c6a515d2,1678324a9db3ed5c,17c87725a8394f85,188c223794c456fc,1a49170f8447639d,1ad7cbf7c38b4344,1dbd250b94f96a0a,1e88494be68adaa0,20a61785ce69ff60,229bc07cc7a4309e,23c7fb12a07a424e,262cb92669379bbf,2728328186a9b6ff,2c2d28e3978807d4,2c7f4be1b5343fb1,2dc866290b14ce96,2e64f8aef9eaaa18,2f45ceed9b52c15c,300f465679bccd9b,30dccbe41dd2fb52,320d83f3eb1c4762,33e9a6912290f6fe,340cfecf188c9bc5,3536d2ba06bb8c16,39a704d81b6bf23e,3a4101a3fcf1dd14,3afc4c700b9cfc19,3b605b7e0a7762fd,3ee52ba9b2b3a956,4146002ebccf54c6,438c00b764200398,45ee6cccec538e62,487f925f512b8d53,4b1d9b941d8cb8f6,4bd1ea1125b48480,4d9539564b808671,4e10addf1f5075a9,4eb43ffdbfe10eca,4ecd478e8cefd892,4f08fd41f97e34aa,53c6d4aee010f4d3,53f9ea786af04ce2,541a421abed59815,55c67e473512d652,56d23d533ee4d7bc,5796f61f4d8361c1,58f022c92310a506,597a9760107152e8,5a0229e0dae1f7dc,5ba4ba8f42f234cb,5bbd4413c07bd2a2,5ced296a387a3dae,5f4880164637b16c,645b54d0804c16c6,654c4b5f448a1ff5,67b93b1ce16692c4,698945e6e93cb3d7,6aa1c7892417b993,6b4c181aa84f6316,6bc80d766c31906c,72d045593ef19dec,73c886deaca1651e,766c7db9b66dbead,7807ad166a06a02a,79e53fea4182753a,7a0ebdcd91379dd1,7a8266f97bf7517a,7afedd2da1ec4cdd,7b2109f33e6fd4d5,7c0b55e34537013a,7dd4f9d5952716e4,8124575aec55e939,844b99cbbf59a3d5,853a54f2b9f237a7,855841f9a1e5a763,85f8b3492dbbc427,861ad0fc3581c46d,873b6aef5d42dc0e,877f6e5dfb796e98,8804049b7d95d0d0,889dbf15ee592317,8c4bede66ea78fd6,8c985a41d2f560fb,8f79fc2b6645e9da,93c696698f1d32ad,94039b8538861472,95960aa52133d219,96d83520668249b0,97027a8a9d07a0eb,97e5988111b0f7bf,9873e80a664c583b,9a1124fa277e4929,9a81511591bacd14,9b927557e5d847b6,9bdd807de322d0d5,9dde4f672148fb6d,9de399798b599a0d,9ea3a27e8399fdf0,9ebb21c56aa6c977,9f4f73c65ad19bc9,a16ab176e09b3aad,a1b8bc890b01930c,a2ea8e6b3b0522ac,a3022856f5b0a06c,a35795e2a71fbb54,a3faf8f4c6d8b827,a47087b236872141,a5c8c8794f8e3923,a629cc8398fd9088,a8642d5256ddf190,a9a2a289b4af469e,aa9fcbf55e575de6,ad870fde093e8ec8,b1230b777eebda3d,b20c4f9dd12b8793,b27826c957ff6c1b,b3b2419dd29cf902,b6491988d550e8cf,b7f488e62a55d4e5,ba63d88478ad6c5e,bba26533dfd2ea9d,bbc0d59a7a2eac71,bcedd189af07a727,c0643901cad5f798,c38e8d1fc728bd77,c3c2699744453799,c3da41b311b50373,c522ce0b01ecd2c3,c535713d5725b4d9,cca40c194a3eb8e9,ce0834a67db93e51,cf76ac3b92cc4d5b,d433f12afbd93116,d48a204a32dce23d,d4ef1bbafd4b2944,d50babc0fec1d200,d5172f52e414084c,d63832276632695f,d89b47a467eb474e,d9ff7d5e74377f9d,dc26b5e96d85695a,df30b2b5b64b7cd7,dffb42874031a0e0,e1180f09925ee737,e19e940ce743aca1,e1d2909936b01946,e4b53b2d31c9fc5e,eaa6f529cfb1b713,eabacc6c33e25c98,eaceae5d9d5029bf,ec5fc3cb2d77b839,ed27f03b00585257,edee54f0be971db0,f08eaaf2c2c437a8,f0bf5f231ac954fe,f2721951148d8a35,f4abb5ef97619430,f6e434afc61b40c7,f6f9e9824bfa9a2e,f7f5bf9e70c84a8a,f9715cf3107914bc,f989a868f88cf349,f9b6efe40bc1e3a5,fbfd8996c6a12ba0,fd826f7206923fa5,fdc86248e5a3c6d7,fdfe52d4dd2655b7"
+  },
+  "budesonide|clarithromycin": {
+    "effect": "Caution should be exercised when considering the co-administration of AIRSUPRA with long-term ketoconazole and other known strong CYP3A4 inhibitors (e.g., ritonavir, atazanavir, clarithromycin, indinavir, itraconazole, nefazodone, nelfinavir, saquinavir, telithromycin) because adverse effects related to increased systemic exposure to budesonide may occur [see Drug Interactions (7.1) , Clinical Pharmacology (12.3) ] .",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:00b5b9d174eb822e,0479e20adfe6ca1b,0490261877bdc135,0afc8c156a38760b,10e75c2facd5e860,13b77902cdc9d7a0,1be3c083d4c6787d,1be6e7b60c441cec,3b15c553b616bc07,3bc37445577d3e30,3ecb36f1846de8b5,4295c361f55f901a,46f30c03a18f717f,48b2061b8e2e2e5d,4934b69c7c5d2852,4a3e7c95f2519101,4eb53270f9dd50c2,5278eb437cc6660a,5a4838b552797341,65796ec68dbebfb9,6a90479cbc4a1f80,6dd96ac0bfc68fba,6f3c98f17af12f01,704c06ca43573513,74ff4745f9e09b17,7aeefa0cd963d8e5,7e7c02c8184d2ad0,824154deab95b70d,825b93044b65db2a,8962d91e81aca6b8,8b247120ec1adcb3,997e1afa9828ccbe,9d3c4422c3b8a45a,a02c29c8bc08f888,a4a4237c5a22d31b,a65bc7cc86a44c91,ab087c41d449d7c9,b2d988a78f668507,baf8e2ac138bfa09,c1febdf5153bc346,caafede4f9706542,e12041356800c6fb,e402f1d6b676ac3d,ec107e94298b5986,f100e452c4befd25,f62a6cfb877509c5,fbf56a173855ff08,fc05a69eba44ffe4,fc98e0a8b5e91ff5,fecf4fc8ada4a8c7"
   },
   "calcium|levothyroxine": {
-    "severity": "moderate",
-    "mechanism": "calcium binds levothyroxine in the gastrointestinal tract, reducing its absorption",
     "effect": "reduced efficacy of levothyroxine, leading to subtherapeutic thyroid hormone levels",
+    "mechanism": "calcium binds levothyroxine in the gastrointestinal tract, reducing its absorption",
     "recommendation": "separate administration times of calcium and levothyroxine by at least 4 hours",
+    "severity": "moderate",
     "source_id": "interactions.json"
   },
-  "clarithromycin|warfarin": {
+  "cefixime|warfarin": {
+    "effect": "( 7.1 ) Increased prothrombin time, with or without clinical bleeding, has been reported when cefixime is administered concomitantly with warfarin and anticoagulants.",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
     "severity": "high",
-    "mechanism": "CYP3A4 inhibition and disruption of gut flora by clarithromycin",
-    "effect": "significantly increased warfarin levels, elevated INR, and high bleeding risk",
-    "recommendation": "avoid concurrent use; use alternative antibiotic or monitor INR daily",
-    "source_id": "interactions.json"
+    "source_id": "DDI_2026:113cd963cd48e46a,3d254f283ed818da,6323a4d3e53f548b,760487871e627761,8459f6dbd5158ff1,e31176a16844bd87"
+  },
+  "celecoxib|digoxin": {
+    "effect": "(7) • Digoxin: Concomitant use with celecoxib can increase serum concentration and prolong half-life of digoxin.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:001eaae9bb7a87c2,025306dcc31c4198,032b6af2f7f107e9,033c3b536d0b213e,0354b4e7aab330dd,0470efa032b3a03e,0489704655de8f6a,056a7aafdf7e2e69,057af13b57a7010b,0590c5c6f17bb808,0686ca2a7155c15d,07690653688f0fac,088157ea63989b1d,0a43f6ebff61ef00,0c108e0823433a19,0c598a1c9118c73b,0cf3cd6d12c3e7fe,0dbc10d633e6d4e0,0dcf71af3987d892,0e1339a9e4109193,105a128e4adc46f8,121f20ca47766ccf,13d90056fa8ff604,1431bc8bd7f4c850,14cec346d8448917,15b5b1a1b8839763,15fba12fa705dee1,192af0f8a15081cb,1a70d57db9601f1a,1a8a2898fb2e5973,1d938ab1092b1f82,20e35a96e09d89a7,217466f471a8d12f,220c475a4450f336,222e8ce1885293b7,22427a03011fde1d,2333179459df7643,23acd044a61af807,253d5183e16b856e,26785922c3e4e41c,273bdb4c9fc915e8,273d10eef912bd21,291f1e37601bd91e,29c84d14636550ad,2b29f1497be9c0df,2c1d0c9a2ab61ec0,2dab3c4d17f6d483,2e6751c5100d77db,2ec5a638db892a55,302ae6f6069561c2,30d4004671fec238,30eeb395b8954f0c,328321ff30fd7d0f,3400e982a1a9ac5d,351107fcee8ab1d3,35ffe31d80dc6241,364b25118aa25144,372036b23ed10b5b,37543c2f8094c208,386270dceefeb6e1,39eeb5ca1c514492,3a69fd4198e42298,3a7bffee97c048d1,3ba29ca365bf7582,3bf72162ccbdcc99,3d500341419626cd,3e939569fd92a2ab,3f984af1bbc6f745,3fc418133bea0151,40aa0837dfd56d95,4248b6a94dae6eff,4387170bba6b4c2c,44164cbd13a75ea9,44460ae1d4d028eb,44f354a53e66a0cb,4673d6883b405d14,46e27dcc923e4510,492898dd9c0ffbd4,49b41d3b76b928d4,49c269c181a4b601,4c8e0c86ff346951,4d91b40baf6861aa,4e8a5a0c578c39dd,4ec950d4e5455e6f,4fb025f7c85ea555,50e70a742c2266d7,51a874297214d7d4,526377f5153e4a4c,526e70fe74f84955,53c047cfcb26d154,55f179e0105d55f6,57ce2f3d78772c0a,5871386585972161,59308cacc5a6a4ab,5a63e2d463f7d023,5affddc85484c120,5bf6e2eb5e03b70c,5e26b21af5c5b6fd,5eb4ede9330b2da1,5fe4a005157f51b1,601f4df510f4a867,626a1dd8615f3a9b,629d83ace9977489,62b57911d93c2124,63d7d1704604fb28,65a1ca94e0d82ef3,665bd84960db5a5a,696fee3c4ad69956,69d9816a27a791fb,6a1e1ec943d79e59,6a714feffebee411,6ab4105986c783b9,6ad0ce4bc814a673,6be527f53353a03e,6bf5fe02a89dc119,6dcf3d91369795d7,6e2043bb2d5d4ccd,6e8f2960bff2a036,6e975f6d31e314b2,6eed7931be4de387,70a3a5deeacc28a3,70f41db791a6b644,710232f7d78bed65,71607369d3ab6933,71db580d58223824,71e073fdbe33c773,72170d0e6967fe89,74b7434c692feaae,75e044c3cb42a3f5,77b9c8ad52d4da96,77ec4af9417d9586,78eee3876cb40c60,79273b5e2888066b,79bf7af72a94ecb3,7acf779fa25d15a0,7afa7d9553eafcc1,7bee479ebeec1aaf,7d0db882fd0ab2ad,7d68fb4ab812403d,7ebafa6b3f9f6ae3,7ee3aa6036252a62,7f84c8e240f15f27,80a8a987467d508f,80dc88b19a8110b1,82acf3c444099f2d,85cf1c7808c8f898,8813c4819b33a7b0,897162b9c4467c78,89a9231d33806eda,89bdf96fcba860bb,8c400b1fd3752f07,8ccc6fccd29e7798,91641c304e953963,91ec5d51a4333bcf,92dfa65e49fd8664,931f585caf3a79f1,936bdf8fbbbbd486,9380c3f62123d9b1,942ecc1010b1c1e1,946e2b965747ec9e,9600912b8679d99f,974847cacf6ac580,97cea556a09e3464,98ebf02f306bca22,99dc946af41ebd36,9a3c058247b30553,9b48df766f022f9f,9b6687492545cdc4,9c7f03440f7dd450,9cd5f3bd4fe03216,9cefa0f73f0ecea6,9d5d5b6f7ea438fd,9d96f77613f73178,9ef93a7bad39479c,9f53fd924bb440ea,9f681f1ec48480fa,9fe6b6a745329a01,9ffec20796e9633d,a0090239768aba4e,a1ed8499c643045e,a2181de4645506be,a3bfba1e9b50f521,a55060f394afb78e,a76f26ffc58339df,a96acb93d9125195,aa037c9278e072fb,ab8970e10e949980,abf23f5300b92053,aca06e82ac64ad23,acad77d1150542c7,acf7f6c45f5a8ce9,ad978aecc8fd8a09,add68df4091388b3,add873656baac2fe,adfd652c3dc6a990,ae452954fdcb5d72,aef4e99ff499caf3,b14a20e48f6b7bf7,b14a5e9f924ffa02,b3ba8bfba9525afd,b52647a696573d4e,b90bbbf6659200cf,b9e319bae9e4466f,ba191de2921b65cf,ba9b394c9cefb72b,bab84739a2224e8e,bd0a89219b5a1ed4,bebee34d111221e7,bebf9af33f45dc2c,c01931248ba18316,c13e62396e50d9c4,c185052184374e87,c1f357770fe36d3d,c23afd9506adf55f,c242d2456f23397d,c3795232671a33d8,c4584877d15e381c,c4602aae81f2dea3,c6b11c38a0ea002e,c775ea0c182c9105,c847c46dfc0c83aa,c8a5fe44ff7ab4cc,ca4426f272b3498b,cb00e832f15d7dac,cb91d1326625bb7b,cbd0dad26240d51a,cbe3bc314450942d,cc159935f67b00ab,cd70a6b9428939ed,ce088759b11181b8,d1244f0e291f528b,d5befaa914170bee,d6c6c5453f836f30,d798b4b30815f5ab,d81d2f2d9c60c4c5,d857c2e7943b7de0,d912c60d9996d098,da42a79658b7f01d,da8d0c7b1835fffe,da95345a61083c99,db7d580fdc062a2a,dd5def3acdc4fa38,de2ae65323e3ac66,e1d3a2c3ea010a34,e1e94b336f5e3c6b,e2bc1a03cfacf0fa,e2f45ef7dc5f3859,e35e728ec6be6a1e,e53a244dfc97b7d3,e5e9d49e69c3530d,e715675a2c1f6030,e76eeaf4f3e2dee3,e7a493255025ab73,e967f2072a077d6e,e971c50d6b8fb578,e9b464a7c7eb502f,ea8f81ef9ec6a095,eaf1d8c0eb12a2bd,eb18b8913de0ae64,ee663367687f3630,ee9d0a5c22fa872e,eef40d9ec400b3a3,f06ab9cc4fb83c24,f2225b18ec2b14e5,f24961fe7147f807,f6d077a6b5db66b4,f7115683787c87a4,f8980b0a8272f078,f8dcad0792e323f3,fa728e1e92042d1d,fbbe8255105eebc7,fc91743a85523329,fcd036a4e60d597d,ff7451f77532f030"
+  },
+  "celecoxib|warfarin": {
+    "effect": "7.1 Warfarin Anticoagulant activity should be monitored, particularly in the first few days, after initiating or changing celecoxib therapy in patients receiving warfarin or similar agents, since these patients are at an increased risk of bleeding complications.",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk",
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:00fca9c18a2c9123,015ed064cb0ccaf8,01990eb3df487310,02246292c2c58f6c,027d1f462dbf0c3a,02ae6b08fbaa1e12,03089402cd5b3d75,03c3bf19d6c704d9,05083680e9aa5832,05876ed44b5bb9c0,068e83346c33daa1,06e7cf6742946198,07946ceb36e74b06,07f72f5dc92659ed,08e0568292ca0bc4,08ff9f9035b892a3,098a1c3fe53c11b5,0a597d44a0c6be7e,0b36d1b677aa1ad9,0c8fe08ff72a8f80,0f62c3031f44ad4f,0fd5f1afc56ba393,10515d27220eeda2,10c3bbdf9f05566b,10fd401d3bfc75a6,115ae56adc0c8679,1239ab748e7de0b4,126148b2ebc2c2d5,132e14305bdcb588,1342f7e36315c8ff,14411971bb0887cc,1528e1beff37c7c8,158a5f6f845ac995,15f4d918374e92f9,164f1901aca3b99a,16555fcca96219f9,16da183e568b520b,16e24f16e1314e70,17a6a9c7f29da4fc,17d4bde03de936a8,186d2e0144542bf6,18fa509431a0d541,18fb1609ca058d32,191434e02c38cd3b,19bfe5852559f335,1abc655c04b732d9,1ad8dfcb01d08330,1b8504a2491b01fb,1c0b5af5628b90b8,1c68f3c7274ccdaa,1ed211f1934acb09,203329b20236ee85,21b224f10d3eced3,224af2e7d4610a8f,2252ad350beb8f2d,230c534e07222b08,24057ef48ade1c5e,2533b82160ae0df3,25674134127fed97,25d0950ef0203893,2611f72e6a993624,2677334155121fcc,26eaab734bb8664f,28415b2403c1aed3,291d9c1246b1cc8f,293651a5b868b17f,2ab546f13e175c0d,2b12b1e0c369dab8,2b339e525ee55536,2c021c4ad06cb128,2c91086666e838a6,2cb0833084496c77,2d4fe7695300b108,2ee298cbcb600073,2eeb96be65d12fc3,2f2368c6316c9791,2f6fb4b767433173,2faff311e16520bd,2fc197668b72dc44,31168f47ffe2feb2,312787b93165cd60,315d789d5c7bfecb,31e0c612eaafbb7a,3360a55ed208b9dc,338b9aca04b31b8e,34b562ada0e05947,35522ba86ac824aa,35cfdc61a3b717ba,366be57d9fba54a5,375ecc09c9b270dd,37c736cf0782a66f,38196c5ef63800c1,381b0ee0052102df,38f26f22d004e831,3b8a8fe89cd99e4b,3b9561bfbdc79579,3ba4e8564e554679,3c3c127f6a9625ac,3d8008bf3ba7fe62,3dd462bfde59c405,3e8a70d7c284a9f6,3f272f7b1adadd14,3f3b09a252ccd3fa,404bc0b94ff476bf,409bb6989749ab24,40fb6553ec61ecfb,415265ef7d26800a,423987666e400f17,4241b22015e0be46,42494d7da2f1e493,426126de229b27c6,439dbb9bfa205e46,43c32585eef332a3,44e34c34f627e3b3,4522dd7eb75ae4ce,454268b7ea7a000c,45654917f7f2149a,4579d028ff4bfde2,459583898b786a31,45f04f29568c6f3b,45f06b72cc2695d4,46021f5473ac8984,4730b3b3f7b26043,477530eb33a3eb4c,47b746d353076d1a,47db8100f4bc2497,47f378e738afa63a,48018825c1527e23,48d94b1ea37695ae,490969755990efac,49706fb9fc758868,4a95f36f4520c6a5,4bfdfd9449117d84,4c403df41e98de31,4cab5c82134d81fb,4d5c605b5bf421b7,4e38f99e3cdb9fd9,4f71460013798654,514c67b76f08e315,51b08f2c1be4e64a,520fd4adf8153522,521c4d0a8286d5ff,52b647e66eeb4cf2,52dca896adbf071d,5321630c96e7cfce,543923c20489edbe,557dc2b1cf2a9323,5591fe0caa335a18,5695ef5310594681,570a92698cf5ef5f,575fdd59cbd18327,5795393473f4f8c2,57a238628c4972b3,589b08df218b588e,5a17e6364ac25aac,5a2063a7a0524ee2,5ad60caecca45590,5b9007892ea991b7,5c61554d71b24c21,5cf0243c76ab0210,5d4274e2830f5e21,5dc9a7d9750420d7,5deec59ba5cf9d48,5e2d7f7372dc2c05,5e2ef95bfc7d3d33,5e5144592a28240d,5f0ff59aa5b3191f,5f6aa57b93f9b25b,5fbfe05644c24428,600fa031a2560c72,607df2beac0a8e9a,61ace7c799450535,62221fc2555e6d6a,622cc602dda2178e,6406e537e8b458b1,640ad6b34af136ac,644964a15035ecde,6485fdf833080815,660e9304fceac4af,680dc99f791d4bee,6820b4cfa8d1bfb1,684ec74b4e3426ad,68c2201732936ecc,68cc2015484334f3,68ddecd2e15e7142,692bbe408f587c6e,698f91f6b6b7977f,6a55cac8e31354e5,6a72483145832223,6a8258d5d4569fcb,6acaf91f8d1175c3,6b26a6e37a392f0f,6bb996337f668dfd,6c12f8ca103fdfdd,6cb8d79c34f6c04c,6d1864b465e89efa,6d28fb9143238d0a,6d87fe5ec206e76d,71b7566a60908a80,72110c43ecb6b76d,733a489028e940fd,7349be39a0726cf8,73893dfb6ff742c6,7428ebe2d75d1f78,7590e0a115c0f3c8,75bad9d992a8be68,7717073897dfe7bd,7758fd07892381e5,77f332925e7cb781,782590bc1be9b03b,78eb9e9e1a8c5241,7a3fbce186f023a7,7bb23328f301912f,7bf0afa41f207d61,7c99a7c3c9f09336,7d54132a5e59e9a6,7d7facd25b1da706,7ded347e0ae08c56,7eb43fe99024c275,7f0bf96bcbaf83b6,7f326738cd05d571,804725ee9ea7ad25,811dfe7e87e17e60,8128500706e2eb56,821fdb6cb438e982,82955df79719a567,82bd84631d159a6c,83d53f18aa7a3d56,8429cc4e63329ab6,85f355e299e47db7,861559dd92e1834c,8644a33ca75abce9,8691db1fa399ff5b,86a750da39c1b797,87283bfa34fb3f12,875489297216f817,879f6611f66fc73d,87b0c5bee6177923,8831ed1a0ff970c6,883bb7aca07180f8,88991c4d42ed867b,88ca171d493feee2,88df78ca48f4cb99,8b05342e38d8576b,8bb1d97524e8221e,8dbaa59d0ad05a71,8dccb20af99e28dd,8de3f4b49ff7e59c,902a176da43374ed,917a9c5b7354b2e3,9184ee72384ec36d,9190ba4f65fb4c8c,9261d10ee5bdbcb1,926dd547074f4476,9291d79495c844e0,931abd7b45d7a950,931c83f5406a793b,9327aaef1c5eabf2,93adbd4abe27be72,94120d715da60785,94d35a02898dc968,94eec4dea28c9969,95f45188478ff26a,95f465af8bb32b99,96598b254995d4a3,993897dfa5c3f221,993cbdaffdb92d0e,99c3de527a5fc1a5,9a4d067721e3ada5,9ac1ff556f7ad30c,9b22ee9e80cc29da,9b3601732146c2a4,9b811653d872e1cf,9bce2c0b6e81ee01,9e196694e0ab03cb,9fba4ec771636f87,a00934071a44e1a4,a034e557e42b4505,a06c1477ae9823b6,a1069a67d471666c,a114a075427dda7d,a11a81f574f0cea6,a1c5b4f52d303eb8,a1d56075addb549f,a28ec6537f658d88,a3e252e429064730,a460b0ac2943a382,a4b696f54da9c5ee,a546cd744b3e458b,a6162e0ce7e9e43d,a6db710885a63e00,a7364a98098c3457,a7b1ef82aa571bb9,a81692afd195648b,ab8f4aa3a64e21cb,abd0f1ea1c420f69,ad070bbda03947bb,ad7542b9406c9f78,add28961b5486eee,add8cb8612165ac6,ae01e108393a78eb,ae14747997204200,ae63dacde877f1ea,af1b19c278229aa4,b03c91b0cca41c50,b0a8002d679ef14f,b0b99c8ce4daf595,b17f0efa1b13c77e,b1e6881c69a31acf,b28e495548954945,b3a30cb891f77b7f,b3d016b38126dd37,b3ede1ef4c7231ab,b3f1d344b2816d31,b4903912e9f78b64,b49c603d0fda1a11,b4cafbb41de28072,b54a1dc1e943c798,b642dc0ce8256703,b70e277a780b24c0,b8633b0744112b65,b87b71717230b791,b8c13917b361ccde,b90e55b89af43898,bb9fc75f4f2df0af,bce2496f3b3e3ace,bd4ce7a012c18d8f,be7d0f012e7b8de1,c01f902a5994337d,c0ed9193edd94ad7,c0ef7120fc6e63bc,c13d0faf3263badc,c1c1e255af3d4cd7,c201a85c7da7c94c,c204d17cf65be884,c2440e7cc4d0bcb5,c25e5b4b1d9c9a76,c397c0b9f2e7dea6,c43ffdba5ed62a3e,c482cf8a25a30f88,c50f87318078f0fa,c510679c2c11e324,c535b780bb7bf647,c70892ac86bf71a8,c75f7c12986bd826,c81a520f190a6145,c839a3ad599b99c7,c930b0e4f370acea,c98e8fea9ca4e8ea,c9b952caac02f908,c9edc8a38fc3d598,cb0a3308f76a0458,cbbea965b3712b20,cc261f99c2208f22,cce1a74e5acbfbd7,cd2c32d9a243ffa3,cd64aacf17aa1cb3,ce2f717c9ebdefdc,cf55b98e5ec76c56,d029307b34ee10e0,d1069dce161d167d,d14284f96a2cba1c,d1d847e85c3251c1,d28282e8d2c508a8,d2c146d9d34b40c5,d42ea0968befdd8a,d6dff0403d711fad,d7a909f2dfa3dfcc,d7bc2f5c4678ea6b,d7dd047821fc83fd,d86750f9c0e6bed3,d96dda72b24864de,daf98866295abc76,db767f4dbed3b133,db8f7b1d3b28f20a,dbe9c1c2ff3d32c3,dc06007ec8824b12,de4d60cac54f4eaf,de94f2a1f678216c,df6330a6ef5198e3,df7c9b6cc652d7f7,e090c62821d3f70e,e14f6a72d5934b64,e2852b51933e6070,e328e497d330bbfd,e365f2a4d2ec666d,e384298d58bb23cd,e4b762fa34a1e339,e6564eef5df46f7c,e8354ec6cf6a7a0e,e84a81fbdf8534d0,e8e539d57bcc7707,ea127c162358af77,eabfdee746a152f6,eae9d640ff08dd36,eb0e5925b76abfd6,ebb9da087607e39b,ebfa99a4dbe33958,ec15ba7aeccb2354,ee327402d7d38fb7,ee3a65f43e171513,eeb8be9375a1dca8,eedf3b0ba52a8baa,f0e839384b7830ca,f0fd32f177183e98,f1796c402d51cfad,f269faac6a58d6dc,f27e7742511a53ff,f3e57ee28f84d046,f4163a8ef050cd3a,f463fdd7b133f4b2,f46a63efb681aa85,f570e3660351dac3,f6ddec1d3b1f37ee,f776f9872696ba42,f8476f7c7142e0eb,f9a6fcf5a16f5927,fa8f317a110cac48,faf20fbf2621ff2a,fc020e9a699b6bc7,fe878293db0e3188,fea97ab40744354b,ff3b5e804f72dd9e,ff99c6e424bb783e"
+  },
+  "cilostazol|omeprazole": {
+    "effect": "Cilostazol Clinical Impact: Concomitant use of omeprazole results in increased exposure of one of the active metabolites of cilostazol (3,4-dihydro-cilostazol).",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:02167fd39ee643a3,065a949ee283079c,0daf233611b2757c,1882e0eef2edf003,1afe9b791c9c81cb,237667fec06092c5,237eb070c46cffe8,34116d4520284c81,55bfc32ae96c7fd3,5d2b771b1220a2c9,62ff7798c3556f04,6d6195110c121066,7516e41620bd41de,8380012edecea7c6,b03b9bbaa4cf4c2f,fa0d9731b36ec45c"
+  },
+  "ciprofloxacin|glimepiride": {
+    "effect": "Oral antidiabetic drugs Use with caution Glucose-lowering effect potentiated Hypoglycemia sometimes severe has been reported when Ciprofloxacin and oral antidiabetic agents, mainly sulfonylureas (for example, glyburide, glimepiride), were co-administered, presumably by intensifying the action of the oral antidiabetic agent.",
+    "mechanism": "DDI source label: hypoglycemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "hypoglycemia"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:03aac3714fb709ab,069e1492a1cdf553,0774e20760e64825,077989a5f37d05d1,0785816f401ba567,08801e0ae7a2af2e,09385fd68a3f6615,0a6d16b0ac4f3e48,1485ebb5ec9242a9,1502f95f5d735bbb,1555ad09ae818006,15ad97463afedc2a,18604920b5991626,1890e829d8645154,18b136bb58113696,211e9c003f488e41,2214a0065f53b945,22ec95179224f11e,24206691d9ad68e5,262ecb756e032ab9,26692b5fe2653c92,28980ea5a4bafc02,2c8bf2803b54845e,2d4a3f5881c0fe85,31e9b14290234474,3397e46b78886a37,366d1cf798497b85,371f9acec2da94c5,37817c51befea7ce,389b98f6b148a054,3b179f14a3a10902,3c3af9aada4e0054,3d0a3bf5e61ff4ec,3daba762346d83b3,3e48d0bcec0e2bc7,4260230f16ef6543,42aff77fdbbf3650,4394d8d52ffb5cd7,443ffbfb655eb5ed,4476bf29c48fbc85,4673fe83d9dccdff,46a369bfbf26db6f,46b8d37abab440d8,4ad8a6ed0c51802f,50127e5f68279596,518e830416ef472c,52138e876e92a83a,53ceb9062afdd35f,546892d6a3bdc525,5887aa5b7de59334,59e9ff198b7b690f,5ac778279d7ffb84,5af00a14bf912e2a,5be083d996bea41a,5db2aff5041ea925,5e6b0dcaa18754d5,5ec1db1a3a753fe2,60a29872e996d026,629abe9e719466f8,634870c3069cb1cb,63f374f99fb8aee4,648954319b438689,64a85d59085ba825,6673073aac486722,6ae538f236038eff,6b9d9321cbc98f0e,6c2f67771fa8755a,6d09bdccff459e8b,75c579842f25690f,7db8d79c5ed06431,7e9159279c53522d,7f3ffa2fa41e70c3,7fa352b62c081e58,844839d47e11487f,879ad28c34163968,87cbdca4154084b4,8ac207279ddbcc78,8bc22ede6a22d1c3,8d89dfa1d5a344c2,8dffe9db342cf405,8e72160a6d443430,92ed7f72835204fb,9aa965c39d2f0e9c,9e11dcb659a62817,a22868683d1212b4,a56cba519441292a,a5b17a3312b85176,a677a2a89ac23f6e,a816746c183af328,aa18aab998e8b7e9,aa8a264287078c62,ab34a15bc5027059,acd897f2be6c3443,acf70ed418864834,ae843025f6641950,ae92bac11a06dcde,b8a6c8ab0d76892e,b8fc788712ba1394,ba8e9293283f333a,bcb31760c91d4fce,bd0b038b7b8ffab1,bd3473e39dfe06f5,bf5142ce8bec4211,bf8b62e079cda953,bfddc6002873e1e7,c07dd9003b29f53b,c193aa65bdddc457,c24cefacfef60dc0,c45ce7e8b3ca3ede,c7718612098e6548,c97f7e0097fb8a82,cc4b4eddb44b7b30,cdb2903b2dbea6be,cea16f5d096c3634,d28a2c173446e3ba,d2e5247f8b74f6b1,d5f301678809b708,d68d277c39f33d21,d6e121c728d53771,d7ee6f062778300b,d84e2d6c871c8ca8,d9333324d6bcb364,da6ba5d8eb830ae0,dc680288d8442e01,de895e6e6dd37944,dede12a6dd56fb25,df2ef0c859cc461d,e0b464d671ba4643,e23dc561af7a0ab6,e2c0cc730e471582,e58186a8cd16b4c3,e6fe973e96f30d91,e84a63e31665cf3b,e974abb40b38defa,eb2f44868089eb9e,ef26654880f1b8dc,f079c5d50f6fb693,f5566c5e4cb481f8,f7455f153827b103,f8c43b7c37bf592a,faf8f89c84c76285,fc72415234c911de,ff3ccafe8285e478"
+  },
+  "ciprofloxacin|omeprazole": {
+    "effect": "Omeprazole Concomitant administration of a single tablet dose of 500 mg ciprofloxacin and once-daily administration of 20 mg omeprazole pretreatment for 4 days resulted in a 16% reduction of mean C max and mean AUC of ciprofloxacin.",
+    "mechanism": "DDI source label: decrease_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "decrease_drug_exposure",
+        "drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:1df8fbed9be24a2d,24f15930575fc0b3,4f6d3ba3e4183b25,51d94066dada1890,5547773b0a773bb8,60e252c2c9d24e18,ae59ffb45327f188,e99caf9b9b77ed52"
+  },
+  "ciprofloxacin|phenytoin": {
+    "effect": "To avoid the loss of seizure control associated with decreased phenytoin levels and to prevent phenytoin overdose-related adverse reactions upon Ciprofloxacin discontinuation in patients receiving both agents, monitor phenytoin therapy, including phenytoin serum concentration during and shortly after co-administration of Ciprofloxacin with phenytoin.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure",
+        "avoid_seizure_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:018140117187d05e,01b632702c7d3c7d,0238ef39dab8384e,0342628108c49dcb,0447fcc14c429709,0499c175b7cd76f0,05003e2e835af73b,060c462096b4a943,0726038b045e5f3e,0777457be7d99017,0803c55335fcf81e,09c467d1ea919d5b,0b61cdc85d826d6a,0c03cf5391d53002,0dd0ef2835c440d8,0f79d4878e748f31,0fe014428309bd21,101236094b9d4977,12371061d446bdf0,1286bacae2ba9e06,12cea1d507cf2ef1,140c62360088e13a,179bb02fd6c9192f,17ced3ed5453a67b,1879df823b9e4be1,19fb692e818d0ff2,1a247d91afdf187d,1b83a9faadb55709,1c0729e575321aa8,1c562071b81557c0,1d162e677b0a6900,1ddf7ff813dd2792,1ecd200074be3159,1f4ba0ec3c350104,1f63dbe5107c74bb,1fc423896d2516bc,22567a3a56ccdc7e,22d193b213a4302a,231c1c576b544fc8,2325251451e7eebb,2335e73fcf76079f,246614ad54411396,24b6fea946ac486d,256944b6f19653a9,291285a94b3d26b3,2b59eced77e0c96e,2c097f561cddf854,2c260f6b78e02b30,2c4c96c1785e26ba,2c520cb159f16a2c,2e0889e8647a8573,2e86d941d878d502,2ef3a0aed32de0bd,2f4321f816881891,30699524a77b6823,31433debb8c52195,31def039b7b1bad9,346d349c0d270ae4,34a2be68411483a9,34a7a52e3fd07ea7,34ab0f0407890c92,37e88f834fa4ce0a,3a4ee6be5e794b49,3be366d708f28dc9,3bf4bd95f3141f67,3cbaf1a31c8c72a7,3ccdcbe7c31ab67a,3cda3c76d1fc459a,3d6ea46452439cae,3e8532ba5cdeb33b,3f9154e3f33f40cd,3fc72f671ace4edd,42c81c31a8b4ff8b,4312b58aa62380ae,455e5a26c5b9defe,45ab1dffef3f1f76,45de1f1831802258,4761d622338f2970,4791fe4de40abc35,48734f482d4eac7e,4c6145d54bf0d1db,4d34fcdaf0b93c46,4d5bb17a0e50bd68,4e759f6d18dfff2c,4f03d20810055156,4fbbd7e175655416,508284534c0be9bb,51ccee0dcb5694cc,5205a74b5df59479,529787c73b4bd173,54617ecd4c6d7bff,569337171dcede5a,59f11a3aa27324e4,5aa78934e35112d5,5ab02e0feb42c5ae,5bb0fd3708f73cf4,5bda78ad553f8dde,5cebee6426c580e7,5da5fdd16d709a74,5e236cc7926ac1a3,5e56cbdd32723d6e,5e855061c0f701f1,60e99f47494cf457,6225b426d7658614,624e65ed2f7197a5,62bf0a3104259a81,636df4942babe7eb,64375b71c016a2c8,6463eaeaf5fb6cf8,647effb8399336cc,6507a563896e55c1,652e464e6a1b8342,6569c41fb8058d91,6663e78e47f171cf,67fd4787efa83b56,6a8655a75c875547,6a89c67f6c10fe48,6c486b072569b59e,6ca18d863bb5c8c0,6cdd9ab05a7b1c81,6cf1826ea104ef2b,6d994640955fd6af,70b4870b57edd6d4,712155e7feb67d91,714615e05f63dd1f,722810d9ffed1d25,7439f321b9a33687,74be4bc8ddf9c905,7501bdcb4a89b80b,75401ea82901005b,766f4909637f3942,76dfe39680084140,773f93a71fa078fa,7892097358e66111,7a2b70fbae0b1673,7a3d742b5f09906d,7a420c2f667d687b,7a56577bbc635322,7acf0c069d0c19cd,7b152cacdfd792d5,7bbb8c65bbd4e764,7c6b2cc8752612fd,7ca1e44acd8394ac,7cf3a9d65cde9f63,7da41f3b5fad1c41,7e0094a990459acb,7e2a6242bee5a5d0,7e3096d896f7d361,7f00d6d2580eb443,7f7b3bd55b983fb0,8021fb39d71c8780,802822f821eee165,802ae3dc97111428,823b31d6790b4aea,833a8ff3861b541a,83cb2b67cb438c36,842523544a8c955a,84ea391ddb1e1511,8567b79d217b042f,85aef4252a14731b,85d7623c51f429db,85fc063b773b0dd9,87240ffe973817c7,87c62b9d70d6abee,88f84be20379c75c,8a5a40da3078a44f,8b4a85331db41f0a,8c69fc70be60ee24,8c8d09991c5290ed,8cf6fae6cf4ca6f6,8e2d8a546e86f572,8f1af0f9d1b7c3f0,8f772456f01d5aea,8f8022729a4f36d4,91045c96a40ef208,9171dc823f481522,918a1317fc616553,9399ab6334f7882b,9519b46e2a575fda,9754ec1377a3fd25,9763bdc09eddb6c8,98b8a673e4dbbdfe,98e1db8572e4a4f3,98fb517e266d1551,9ca74ae21d1d21d7,9ce1189b92696e81,9e424d3e6e29fc8a,9ec88c10f974be47,9f701aea98cd31e6,9faecad097749c9c,a07a3568ad75a49d,a25ef66c37950411,a2e6eaaa0fbb65fb,a3688f8d7f9a869f,a63a6b485465d685,a67bd2fda66ae08d,a6a1dc3c6bc535ee,a7d4f7749c917f80,a8bd77103966c823,ab844e97cf45bcd8,ab8fa16f06695bf6,ac80c997956de5e2,ad1788813dc5222a,ada788824f5c0d70,ae097f17789ee48d,ae22b3595252681c,afd8124e2f9cb54d,affc9fd0c9156ed9,b37bd2028284a044,b66d088888a46a29,b6910765769af96b,bb02d8fbdf78acb1,bb4c86b638c57f6f,bc1e85534b9cf121,bd0d2729fc87ac07,be529b93a0e2ed71,bf4c497090dca85a,bf9672146110e0c1,bfb927c01c606109,c034cb5ca4cbf7cb,c0b0255757279468,c1335cbb43432398,c1af3dc4ca385aac,c1d82cb99ce17f7e,c227fde9d43e6776,c29056cad5475e6d,c4451bcfb050b422,c45dbc958628dc07,c49d54ce63fe211c,c7c8587ec5bb1d60,c803b53cf9b766f3,c8676b8c811bf9ed,c92e0e5722463285,c9cb2d528134b333,caf765acdc2ee4f9,cc964f9527b802cc,ceee9c6548553c2b,cfb01deb1c2f26d8,d1deace82e8d48d3,d3196e68e3c4bd38,d37bb00168bee017,d48f3eb936911623,d52c7849966717ed,d5e18b17d6933a8c,d5e6ae400b7d664e,d7f73ffe26e60812,d82080a1daf78902,d9fbff3f1df139ff,db676bbe030ca055,dd4896208f560cab,dec6583bf962ce2e,df4ada0e7a6cb580,dff750e308624e77,e0d5a8b16acd3d15,e1ffc7f6b584a8be,e20983a07aef3c8b,e2fdb1a4b26124c2,e357b6a01e503e28,e35c4bd9c1566742,e36edcc4e1a28d27,e4237a22ce0446fc,e453b12c80687c76,e5f64839fb314acc,e739db309c388f63,e81511a47afca043,e8a107a193216521,ea2b1fcbb2038557,ea4932e788d997f7,ea4db6d1faa4694a,eab70c23b5b2a961,ee2d78eac23fe42f,ef79c71da28ab26a,efe921600e5dd37f,f04219f02d1eccbe,f07d5b58bb4ecfc9,f12a5228491d6c2f,f284eb61e3cb2648,f2c15d89f4ab8ef0,f3404ed2fb61ccde,f3632fcc6239de30,f4d39057b427275b,f60f77dd1528e2d5,f701df5d9c1d94f6,f9dc27c01b583441,fa3e45e89fbc580e,faffe107d94416d3,fb2eda964039f206,fbc7be85123d5bf3,fcae2d40ce391144,fcc1ba30b3e1b8e4,fd4725ed1ab66d66,fdde570cb55fa875"
+  },
+  "ciprofloxacin|sildenafil": {
+    "effect": "Following concomitant administration of a single oral dose of 50 mg sildenafil with 500 mg ciprofloxacin to healthy subjects, the mean C max and mean AUC of sildenafil were both increased approximately 2-fold.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0fa13a38de0205ca,1bae644b11ac0ead,2a910556cbbd15d3,32cf2fcce570b3cb,5e966172ec467de0,7817c9ef0516c94b,799e0cc6723e3ad2,83467cb2a447df0b,8356c06ddb8fb751,86672970f0942919,c1bb0917fde8a634,caeadecf93634910,e4afc6df28a8e33e"
+  },
+  "ciprofloxacin|theophylline": {
+    "effect": "As with some other quinolones, concurrent administration of ciprofloxacin with theophylline may lead to elevated serum concentrations of theophylline and prolongation of its elimination half-life.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure",
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:007937c4d6f14593,00b2fff5a4aa98f0,033e5dce795d95a5,09eba906c1f97b52,0b35283070f0156c,0bff9723044a754c,0e28c1bb01c69ada,0e6bed21c94dbd7a,0f301d194850042f,115901641a5abdf7,15c35345c9abc836,1640d5bf3aa3065e,1bf08e1105a6b775,1d06b17761f5c8b6,1d860f13a44a97a7,1f0c60d4616a37e5,1fff675cd43b8a92,20b1ef8dcbf12e96,217d798280300c79,221ec22aca5e320e,25b8ffeec44337a0,26233245c6c4ad9d,272bb978b479b4d3,2ea93f30d00c2e54,30915af6728f248a,32b0d9b764079fca,32f27091ea0d4d45,334c903550e69486,339ae2d2011ce4da,34f8a26c0088d2ab,35bc17a9682a0bab,361c0e44f59406eb,380b216b986d8cd6,39cf97ea0f6e7769,3a501ce9fc8ca097,3b11ab664b664ee4,3d22a863cf46ade7,3ed095f2ff75c8e5,4087fbf252e71a33,40f7b2a146e65dfa,41538d69597474b9,42a655d860751d3b,42a9df2daaf796c9,457dbafc992c6faf,45a14cbe52344285,464767034ad0709a,48e347046f9486dd,4a072292545df8a7,4a51dd64d260f570,4b9e41aeb0aed3ea,4ba231ca60ed1791,4c4a990154edbbad,4d02da476adf1e85,4e8772ebbd1be48e,4ee2cbd0365a7610,4ffcd5f80bd58c9e,52afa4e8db37fee0,53584a7f5f477f37,552031d2e493920c,55c53a362315d0ae,575154ec86ff27bb,578c94fa76aedf89,57a4c089e70c1447,59edf38d3c4a9e77,5c3716b39bbaa09b,5e0ad597479ea37a,5f648a71b09db102,5f85665b56fc4f06,60545bf30f3def21,611cbee7fe8a214b,61c1d2736518ea09,6292e6fb68c52e0f,62a77d90cfe8ad76,63f9e742c7f140e9,64595e97d38d50b6,667bd0cef9a14640,66d2431cb459778c,66e63d2973067fa6,67ab67fc9088c7cf,685e505971615430,690264c69851a72c,6a343808b8074f85,6af25292553a1bce,6bdf4ee30e098e44,6c9007bf1ab826fe,6efbd355124b7282,723bb0257a9fc53f,745a2de1fde9334d,74eb7719cbc50e7c,787d7f0de3d0e831,7a44213e343aa6cc,7b4a3ce1cda4c923,7bb6152ce3b70cbf,7dc6a502f0a20eb6,80b3143d72f3e9b4,813adbc4aeb5fd51,81581933db0a8d77,818582d3cd371ccc,82509429a6ff4645,82f1fe714a622216,83620514fb1b6cd1,847d1b722b8ae2d1,84b9004b95c9c600,85321607b7eff5a4,8709b345798ecf08,87a954181891582c,8b6d9394d62ccedb,8c0c03b9a2afd5bf,8fc1883f0ad6a23d,912f876fd9685508,928204b9ceeee477,95af445f67a735a1,9681e3f2418cb9ab,998a4ad5d56a0e26,9ab7925e9dbf82f4,9bd727d6b67080b9,9d15e3230f639e19,9db2139274fe9779,9f3c0b4918e3629b,a0e1a549b806b8da,a15071451162bb1f,a31938b5f338258b,a4c93788f2273915,a73fae907490c94e,a7806160e8250fd7,a84d47bd88ddf131,aa5046982694313c,acf37397dde8c037,ad0960b61dcbec45,afb017d48ad87370,b0025107fa5c38ae,b26a62831ff1ce21,b7f4961c89208379,b8b16eb1a822a402,bb7cb3415a901b9c,bba8dc95333239cb,bc77d5f09e42fa81,bdb3f6ca2d004d24,bf27ddf6444dd74c,bf330052787f84bc,c2ceca0837966577,c4d61f7c23318081,c67947bd96ab4488,c7ea242d898a7275,c89ff1a562d79049,c9da8bc32ddae85b,caee69dd03bad2fd,cbfbe0c4584d52f6,cd6cd1fcc1cacf0f,ce40db0b01a57646,ce560bd63c4c9fce,cfaaaa0ba8afa6f6,d1abf8eb61e278f5,d1f27ba00e67a9f3,d22445c566771b54,d49087a1d20e80d5,d52ed1ade83933d5,d5e245624d9d5835,d72cec72b1879815,d859d978f302b25b,d9bc950dac967a4c,dcf9c602e7f0bf7c,ddb6387f52d800c7,dfc71bbba6f631df,e3a8b430ef65c3f6,e40456514da24c2e,e55e4dd4296f40a6,e622661d4fa5b3ce,ea130fd08d0147b2,ec543d99b56b6b72,ec7c4dbecf7d79a0,ed8fa965a2a90c92,f09a6948641e3bf3,f52eacf43b8faf67,f5be25dcb484ae88,f689122098b93fa0,f79ed2481a983e26,fbcb187f83ee4b02,fe7d8c890fdc5151,ffa081fe3e2d6a19"
   },
   "ciprofloxacin|warfarin": {
-    "severity": "high",
-    "mechanism": "alteration of gut flora and potential inhibition of CYP1A2/CYP3A4 by ciprofloxacin",
     "effect": "increased anticoagulant effect of warfarin and elevated bleeding risk",
+    "mechanism": "alteration of gut flora and potential inhibition of CYP1A2/CYP3A4 by ciprofloxacin",
     "recommendation": "monitor INR closely and adjust warfarin dose if necessary",
+    "severity": "high",
+    "source_id": "interactions.json"
+  },
+  "clarithromycin|digoxin": {
+    "effect": "Antiarrhythmics: Risk of torsades de pointes and other arrhythmias with concurrent use of clarithromycin and quinidine, disopyramide, and digoxin.",
+    "mechanism": "DDI source label: risk_arrhythmia_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "risk_arrhythmia_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:6fff4f1bbec2b816"
+  },
+  "clarithromycin|glimepiride": {
+    "effect": "The following are examples of medications that may increase the glucose-lowering effect of sulfonylureas including glimepiride, a component of DUETACT, increasing the susceptibility to and/or intensity of hypoglycemia: oral anti-diabetic medications, pramlintide acetate, insulin, angiotensin converting enzyme (ACE) inhibitors, H2 receptor antagonists, fibrates, propoxyphene, pentoxifylline, somatostatin analogs, anabolic steroids and androgens, cyclophosphamide, phenyramidol, guanethidine, fluconazole, sulfinpyrazone, tetracyclines, clarithromycin, disopyramide, quinolones, and those drugs that are highly protein-bound, such as fluoxetine, nonsteroidal anti-inflammatory drugs, salicylates, sulfonamides, chloramphenicol, coumarins, probenecid and monoamine oxidase inhibitors.",
+    "mechanism": "DDI source label: increase_hypoglycemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_hypoglycemia"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:00f5611ea3d714ed,01df3534084389d8,05f942cfb4fbbbaf,0b92290877eaa018,0c9cf4cb7bd4ab8a,0e9e05c39ed396a7,13e915b4e57b6439,1838aea99b4c0111,1a7c83cd9aa2db15,1a8219189c4f1945,1b08c22014b333c7,1c777cd96d8c2e04,2138786c5ead4c92,23af2e917ca09cb0,2f3d219b94a19bf6,306ca8cd5676a5c7,30c674b4f7517b03,325683acfb0de900,37f46282f81fbba0,3b8bdb97279aa775,4048677e8d6d3d2b,44d48912785cae39,45d79ad0d0fbeb17,49350941c6a39a8b,49d3ca9c80abc86d,4afa862a00b06902,4b128b9601ecc718,4b8d4589ac577da1,4f520a625791f1c9,506af3a319292b26,548c6808b613d596,5641b56f35ebf11a,59572b8ba8a58f0e,5cce4deb40664af7,6072ad80f7afb0d5,6326488034b73aaf,635d79dddf79a29c,64fa4addc334179a,6f5d79d9f608497f,7078c21b4358b878,717103780be4d3d5,7193f211409663e7,78f8b8bb6521b629,79852a9579c83805,7cb241e9d5a9da7f,7ea2bf7ec09448fd,874bf493267daf4b,8a472e2124c0123f,8c4bdf45e779fff2,91fd5c85f4130cc4,9314f015afc804d6,96c3285e05e7cd72,989590fb140be14d,992cb02404d75156,9d44a65e8a5938f4,a168447e802d8c1c,a3703a9e7dc8addd,a620421b8109af68,a988368501ff4ee7,ac03be15b16bb16e,ac2a8d7243ce8723,ac45cb88348219a0,b3b1c7f4c3d86e2b,be09ec95363f4060,c3aaa1206b5c2468,c3f9ba873b915e77,c5f8ed72a5d521ff,c91b85064b491744,c9acc235fb3b6221,c9d99f47e8cfd3e4,cb39e430ed67fdc4,cb93fd707392cecb,ce18e094507dfe5e,cf33d6aa939cf4d1,d0d47760542b36b5,d63bb987a2654245,d7b5e72777155ac3,d9f6ba917d2394ca,e5948a5a76e45219,e7cc2436de70310e,ef879ffa52e910e3,f04a0c11cc26545b,f1c7db1047464616,f50ed4af84ffa5c0,f7f0ba3d2a151bd3,fb6597da05831716,fdac37a4269f5385,fed1fae1d9c0d88f,ffddf82c6a6887c3"
+  },
+  "clarithromycin|omeprazole": {
+    "effect": "The steady state plasma concentrations of omeprazole were increased (Cmax, AUC0-24, and T1/2 increases of 30%, 89% and 34% respectively) by the concomitant administration of clarithromycin.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:00a5e68187749d93,0360e90a40199f8a,114f14f11b85015d,1b11d7b490c4d6bc,1e4f8d38194eed56,1f289809b582636b,221b647b527d5e31,30ae5254c8adcecb,35f7fcfe7fa613e0,36ac39835701c14c,3f6d5b0bd6b43205,4046ddc9dc52a2ca,56a5e3da5d29e52c,9e12a99d6ed39810,9e65c1df2e72cc84,ed869852c9f6d875"
+  },
+  "clarithromycin|pravastatin": {
+    "effect": "Lipid-lowering agents: Lomitapide Lovastatin Simvastatin Atorvastatin Pravastatin Fluvastatin Contraindicated Use With Caution Lomitapide, Lovastatin, Simvastatin: Clarithromycin may increase the exposure of these drugs by inhibition of CYP3A metabolism, thereby increasing the risk of toxicities from these drugs [see Contraindications (4.5) and Warnings and Precautions (5.4)]",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0ba1a7b6e2de31b7,0fdb545bc2a97021,1835586219072b45,1bd7514855527bd1,315534d4d2e7651e,5a40dde53fecc860,646ca674d6fd5d28,a4c59db7ba212587,bb923460edbc2b15,bfd333091a4c5648,c1da4fb41061c52c,c5fb575caf3f86f1,c9ac689cb5ce2864,eb1cb7771b99d509"
+  },
+  "clarithromycin|rivaroxaban": {
+    "effect": "Although clarithromycin is a combined P-gp and strong CYP3A inhibitor, pharmacokinetic data suggests that no precautions are necessary with concomitant administration with Rivaroxaban Tablets as the change in exposure is unlikely to affect the bleeding risk [see Clinical Pharmacology ( 12.3 )].",
+    "mechanism": "DDI source label: risk_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "risk_bleeding_risk",
+        "risk_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:01674594ca636694,06995260dfe30cc3,09779ceaa52b46e2,153f098f237d4a19,176be6e6bf2d651a,1775a2be5aa5e189,1beb1d06161a44b7,289868582eba732b,304ae25086e01fa0,3354757daf2e9bd3,3633263a4eeb9cae,38825518b5b5eb61,39ccbbbe0de652fd,4f2dde5a7ad84205,575933dbc7674322,5a983fb90aaac510,6df3d22205274c66,8246bbfb26594988,8788c140a4e62d57,8c6d0388c7e3ef21,9dd24ea7029dc109,a16eea298e04bf9f,a4e04d408cb7ab96,a562bb0e39221b63,ac799a44a16e1c8f,ad40693abc162c4a,b6faf5858a4b067d,bc30c5a73c2e3418,c0fccd4a6782fab2,c62b90e9fe6f32a0,eb8b286174409004,f4aec82f8543037e"
+  },
+  "clarithromycin|sildenafil": {
+    "effect": "Co-administration of clarithromycin with sildenafil, tadalafil, or vardenafil will result in increased exposure of these phosphodiesterase inhibitors.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:017019112f10390e,028b6a54eb49c71b,036d1cf5dd8fcaee,04ad447dca778c77,08823a0a6aa4a17e,0b0b6bad1309c63c,0e3b5a8595320dbd,13e56b93fafbda77,18a4701cc0af9107,197db7d642f3f6aa,201332dd62bdb91d,22e67847ed7d8f33,23c48303a9579108,25bb3294f415918b,2c9de5b80f251830,2ed69c5873b2e812,372f7293ce7881da,3c193dbd63cef4ce,4311c1dca2a84dc0,46ea31877cb67608,4a964c0151f43e85,570c0acc15ca8671,576fd6648d005798,5d7438e7889550ca,5fd117b961f144d2,61c260bb5bc53318,685b14f27324fc1b,698f9c4e6414b651,6f1ee0ab953bef84,7404ba08692c7cf1,783001599a1c371b,8108d78288f7cd22,8414fa9336f93f17,8b0bec3348e43daf,9c4ab83a8c85e429,9d83329a80086da3,a71174d2cb936a61,a9a94bc9ff3192e7,ac2182cc5ff6825f,b73d013d475217eb,b7fc7100221fbf0b,c3408846795da2fa,c8bffbf73e952dd0,cabc5d99bf606a6f,ceace9b32e9b34f3,d5b14936dc21d920,d701909d03ee2507,d9c60c41f091a00e,da4421dba9a78ca8,daecfcdbc18fbe4e,de957deec65dcd15,e24308e551c7b613,e573a685e3cecfc6,e85e863236208535,f98d3c6e40071e77,fa7f2ffe109f849a,fa88c88f5352f537"
+  },
+  "clarithromycin|theophylline": {
+    "effect": "In two studies in which theophylline was administered with clarithromycin (a theophylline sustained-release formulation was dosed at either 6.5 mg/kg or 12 mg/kg together with 250 or 500 mg q 12 h clarithromycin), the steady-state levels of C max , C min , and the area under the serum concentration time curve (AUC) of theophylline increased about 20%.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:029be8d5a797d254,0dccc6fe98902ea7,10751ad7c5d98db0,148ba8b7b8d15dfe,20c1985e25e40f56,535e424bcf766f71,76412ca963c94400,7d75dfcd000315b3,b630c18d8023818a,c0c765a72694a570,d43f8a954e63dc45,d6215c756304b616,d8688a90a6028f6e,ee09ddee0d676529,fcdf6a74c410eccf,fe5aed16d3e7aba4,ff90599acbbd6629"
+  },
+  "clarithromycin|warfarin": {
+    "effect": "significantly increased warfarin levels, elevated INR, and high bleeding risk",
+    "mechanism": "CYP3A4 inhibition and disruption of gut flora by clarithromycin",
+    "recommendation": "avoid concurrent use; use alternative antibiotic or monitor INR daily",
+    "severity": "high",
     "source_id": "interactions.json"
   },
   "clopidogrel|omeprazole": {
-    "severity": "high",
-    "mechanism": "CYP2C19 inhibition by omeprazole reduces the activation of clopidogrel",
     "effect": "reduced antiplatelet efficacy of clopidogrel and increased risk of cardiovascular events",
+    "mechanism": "CYP2C19 inhibition by omeprazole reduces the activation of clopidogrel",
     "recommendation": "avoid concurrent use; consider using pantoprazole or another PPI that does not inhibit CYP2C19",
+    "severity": "high",
     "source_id": "interactions.json"
   },
+  "clopidogrel|pantoprazole": {
+    "effect": "Clopidogrel Clinical Impact: Concomitant administration of pantoprazole and clopidogrel in healthy subjects had no clinically important effect on exposure to the active metabolite of clopidogrel or clopidogrel-induced platelet inhibition [see Clinical Pharmacology ( 12.3 ) ].",
+    "mechanism": "DDI source label: drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:07b643ba364fcbc4,07e4cabebb7c107b,33c7e102aaf03082,39b3122658fe3e2f,7db1dd3a02d2b2a2,abef561146ed9d0e,bc31847f8a38d927,dd90b57c522b207f,dda0b4b5a205ab65,ef21f48f613a1232"
+  },
+  "clopidogrel|warfarin": {
+    "effect": "Although the administration of clopidogrel 75 mg per day did not modify the pharmacokinetics of S-warfarin (a CYP2C9 substrate) or INR in patients receiving long-term warfarin therapy, co-administration of clopidogrel with warfarin increases the risk of bleeding because of independent effects on hemostasis.",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk",
+        "increase_gi_bleeding"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:02a5b1994c46d6b8,0571edcba2cecd85,0615eaf6c3d3dd24,0c788ec2d60e0922,0c93ca719844ba93,0c9e5469667b502f,0fab0236d3ae5477,15c60d2f587178c1,1a77762c0a770ef0,1c9d461d787b050f,21f623e77ceb14b3,24232279746e1db9,24f4efd13e809dcd,369892490f5d68a0,378233bd6ccb0301,3f440b4cf79af7d1,4ace73ee7e23eb98,4c09696adc7741a8,4c61432d51344533,53b531f9a35e1971,5519ed595ec4776f,5b51489613cf22c0,655fcdc53f9d51df,658feeb6052bee37,6790a16861fe4853,699471f8065172f0,6bb6ee03d9ba1ab8,7091ea62e571335f,7130159b96747159,71d9c97ed2b1c54d,79cf9198e00b3570,7afbdc97b2790eb6,826d6c91a837a21c,8288f3e5e8bf3f85,8964421d11bb0ecc,8ed12d1efa12de2d,92024ebdf323e412,9356916eeaaa726a,98082898a573da0a,9e4afa958392b3e3,a28e1aa47fbb3aad,a3efaf39b791ac78,a9da4a713be2818d,ac607b9525c4eed9,b0fa47ab8398f06e,b16638b52f217404,b1ea887f7c6f84f9,b2bfd5d4470d9a3a,b5c60471ce85efaa,b6cf045daa64653e,b973b16e8f4f970f,b97f891753b4b186,bace4b7bb7de3aec,bc09bb619d5d3845,c4cefbadab663df6,c93d1076dd427b23,d7e061f2c6434174,e24b65227a99d340,e81095f1cf1904b8,f2de3b9e25d0cc65,fb0ee36333dabe52"
+  },
+  "dabigatran|phenytoin": {
+    "effect": "Warfarin Increased and decreased PT/INR responses have been reported when phenytoin is coadministered with warfarin Other Corticosteroids, doxycycline, estrogens, furosemide, oral contraceptives, paroxetine, quinidine, rifampin, sertraline, theophylline, and vitamin D Drugs whose level is decreased by phenytoin Anticoagulants Apixaban, dabigatran, edoxaban, rivaroxaban Antiepileptic drugs The effect of phenytoin on phenobarbital, valproic acid and sodium valproate serum levels is unpredictable",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0c17ed12ffe209c2,0d96fb0b87e3a4ab,541f8c2f3907bdab,9702ca9b58023193,ad3282663fe152b5,bc0bd7e2a6503c2b,bcfff0bf53d11061,bec6660eaa372156,c476eb5371c25ab7,d8264b578d880c3c,e9aa6e7b8a189f21"
+  },
+  "dexamethasone|phenytoin": {
+    "effect": "In post-marketing experience, there have been reports of both increases and decreases in phenytoin levels with dexamethasone co-administration, leading to alterations in seizure control.",
+    "mechanism": "DDI source label: increase_seizure_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_seizure_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0010d3557268140f,0ab295b09e367a55,0d2b6f2fd3c3e74b,109a1768d03db178,1197a546c961a96c,165904341effb71f,1f54c50607148aef,1fffc48e0801d95b,27bfcbc8f4db682b,34f477accdb1f961,3f8bd9406f1edea1,403f5348f3bedc2d,42d0775efe78c81a,438e19e4696a32cf,5252890390458d03,5a2b7756785de652,5b9797f202e5cdc6,603626591c8b080a,624047608148cd4d,6a8043772bafbc8a,6abfbd227584d549,6c5f2da1f66213a6,6dfc7c0086bf06db,6e7e8819af843896,700d57bd5c6d29e0,70ec4bbf0f1eac98,75b1d416c5be7bd9,76d71bf1298f5a7d,77a6b7a6c660b7ad,77e556ae953050bc,7a8943d395346c2b,8089a16bb15c4b75,85a5bd4d376d8703,8d05696af7b38a8d,948ed7e6e30e8fa1,949acf419e39d6c0,959ecde97e91071e,9f38833a1e39cebe,9fdd029cb523f41f,a0d870fbd4c4e899,a585e1487bd46ff6,a83c7f71d4159436,ab26e88d08e1f9aa,aeabfd8ca3ed0c88,b07d80e4f72e205d,b303ab4db4efbaf2,b961bdbc55950c67,c2c18e85a52a3a4e,cb04b5160b0b1860,cbec877f22225ccd,cf6c2a02cf54fa81,d15d1f03f5ab4615,d26b4db6d2b6a265,d36cd5a0bdc0fd5a,d478f580b4b43d80,d7da971f0ea8e79b,dae483be1a7780ea,dca83d34bb2b9c1c,dd4a77f6d9276938,df2d4c59b5129e49,dfb2cb0983feeeff,e2efe51b8f5e5293,e4b781e2c10106db,ec01a7d7fcf5105c,ecc97dd32f7d406f,fca53bd512f96d70,ffce0071fa71d23f"
+  },
+  "diclofenac|digoxin": {
+    "effect": "Digoxin Clinical Impact: The concomitant use of diclofenac with digoxin has been reported to increase the serum concentration and prolong the half-life of digoxin.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:218cb3d2f5d193b6"
+  },
   "diclofenac|ibuprofen": {
-    "severity": "moderate",
-    "mechanism": "additive pharmacodynamic COX inhibition",
     "effect": "increased risk of gastrointestinal ulceration, bleeding, and renal impairment",
+    "mechanism": "additive pharmacodynamic COX inhibition",
     "recommendation": "avoid dual NSAID therapy; use alternative non-NSAID analgesics if possible",
+    "severity": "moderate",
     "source_id": "interactions.json"
   },
   "diclofenac|losartan": {
-    "severity": "moderate",
-    "mechanism": "NSAID-induced prostaglandin inhibition decreases renal perfusion and antagonizes vasodilatory effects",
     "effect": "reduced antihypertensive efficacy and increased risk of acute kidney injury",
+    "mechanism": "NSAID-induced prostaglandin inhibition decreases renal perfusion and antagonizes vasodilatory effects",
     "recommendation": "monitor blood pressure and renal function; ensure patient is hydrated",
+    "severity": "moderate",
     "source_id": "interactions.json"
   },
   "diclofenac|telmisartan": {
-    "severity": "moderate",
-    "mechanism": "NSAID-induced prostaglandin inhibition decreases renal perfusion and antagonizes vasodilatory effects",
     "effect": "reduced antihypertensive efficacy and increased risk of acute kidney injury",
+    "mechanism": "NSAID-induced prostaglandin inhibition decreases renal perfusion and antagonizes vasodilatory effects",
     "recommendation": "monitor blood pressure and renal function; ensure patient is hydrated",
+    "severity": "moderate",
     "source_id": "interactions.json"
+  },
+  "diclofenac|warfarin": {
+    "effect": "Table 4 Clinically Significant Drug Interactions with Diclofenac Drugs That Interfere with Hemostasis Clinical Impact: Diclofenac and anticoagulants such as warfarin have a synergistic effect on bleeding.",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:cf04614261ebcbae"
+  },
+  "digoxin|hydrochlorothiazide": {
+    "effect": "( 7 ) Dual inhibition of the rennin-angiotensin system: Increased risk of renal impairment, hypotension and hyperkalemia ( 7 ) Valsartan No clinically significant pharmacokinetic interactions were observed when valsartan was coadministered with amlodipine, atenolol, cimetidine, digoxin, furosemide, glyburide, hydrochlorothiazide, or indomethacin.",
+    "mechanism": "DDI source label: increase_hyperkalemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_hyperkalemia",
+        "increase_hypotension"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:9a0e25d449e98e84,9fba14db020ada89"
+  },
+  "digoxin|ibuprofen": {
+    "effect": "Digoxin Clinical Impact: The concomitant use of ibuprofen with digoxin has been reported to increase the serum concentration and prolong the half-life of digoxin.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0cab6eacec25d3cd,47e234b69301ddf4,6a2944e104ec3351,71589b17e96b568d,83d8c82a59e38469,89592f764253c30f,8a82a87d72474a71,8e467a49502dceb8,9354a1f620eb1aa9,a090a949e0b41640,a0c6af814b1dbb3d,a2fa2dd127a0b143,a6c5915990b64e9e,bb7980b7c15e183e,bdaba82a0990bdb9,d82eaa86783011ed,e704b95f051f0b26"
+  },
+  "digoxin|mefenamic acid": {
+    "effect": "Digoxin Clinical Impact: The concomitant use of mefenamic acid with digoxin has been reported to increase the serum concentration and prolong the half-life of digoxin.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:129e0f4e892b7273,2a943b802a1124d9,4256df75728db265,f7e4a42a5b547e9b"
+  },
+  "digoxin|naproxen": {
+    "effect": "Concomitant use with NAPROXEN Tablets, EC-NAPROXEN or NAPROXEN SODIUM can increase serum concentration and prolong half-life of digoxin.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0020761cad7fad1c,0060eea45946e34f,02439450eedcb795,03cad034591276ae,03e649f0fdbecb40,0737b8e7ac11caa3,07de12a8359201d5,081cfc11539cd839,084fc65541e5e73f,08eb1e2d315c91cd,0b5d0a19b20c55e0,0d9f5e9a6b04d2f7,0dfbfa47d0ce2cdd,0ed59936a32bae71,0ee95df69cfc5fc5,0f04bb47b26567a6,0f6077998897f0b9,0f755c08957131b1,111608486d9198ba,117c58a68a51ab06,135cf6891b42aa66,1521f3e786afab68,1593d11221d45274,1620b9be15d37cee,17925109b02671d1,1bc30db3b7cefa64,1c66edc7700716f0,1e19e62c1afa73b6,1e6c17ed67d113e9,1f16b9fee3d1d49d,1f28a059edbc789b,20e44b67683fdbca,2467c5566ebe93b0,24e44d5723e406d6,28314a5cd4d1e92b,2a09ea96e8b430b9,2a1a9ce1ed39aa8a,2bbab7628c1692d0,2c74b413a4f6bc22,2cdea83fc2821d71,2de39d0e7ff0725a,329adfa787950429,32f2adc58ef89598,33ff0d99b838dee0,34e338e4c46dba08,35c180f879f4f991,362fbe9fa727afd5,37eb28660e814e3a,37f5f08257fd0a01,3918c7c6a1a38367,3919890cffa9226f,3a402affdae0bf55,3abba87052656f1e,3b180c844c0cf459,3ca215ebeae55d29,3e78519e80ba3885,3f1d3493dd4d1760,3f603414741d1f03,41e947c8b87130a8,41f549d81781eebe,4220c08c028fb4de,4247957d1d8c1e7d,43707d97cd5760ad,43939fe564423fe5,453fcc55735afdd7,45e1c8456bb657a2,4608e70c6c2120bd,4624ba50b74bcd0d,46c6192ff254b844,47a6de138b878224,488765a9931a5bad,48a38b55da338154,4a123a0279a3bb34,4cf0430ab2542f4a,4e07207f448f9e3a,4e761b5d77f97e16,4f1466cccec7402c,4fa2996241d2ea2d,4ffda3b4dd5b0706,51b79621e2082ac7,51c2287bd8662f93,52e4b59c43fe90eb,544561bc572860e0,558f5a8d31798378,5798bb08a7b85834,581dae2cf7425118,589c7997f9c6548f,58cb9b433bb2cbe9,5aa3a4e3a2b9ec8f,5b2e22351859c91a,5f389d2b8c58a250,5fcc60de96e9efe5,60db3a46a07f66b1,61d4d32d68987018,61daed37c6303e6a,631b5bb71cdd9368,63475ce92ec5118c,63960ff254dd2710,63c1a03e59165815,6413efa49aec3bdc,64ebc7989912d87b,6591ef192ffcb685,66d033c9e015d315,670f89c8c3c1d4d7,671c2f0269908540,681825a067c04645,69b56d3fb0c61f88,6a2ad7a65724455d,6a55b77503524f53,6a71550385b01f67,6ab5a5b763f1452c,6b22d5f9487a3dd6,6c1b040c082366a5,6d649fef0ff512da,6f57e9f044d8d086,714d08b5df129382,7387f1ed484c1a27,783210f938bb3a1d,7845437672bf6bdc,7aea1f974ad60cb8,7b3270fc5ae46c32,7bea3034d5fd3bbd,7c3ec7044135664e,7c8f12025214afdd,7cb1388d19d50d1c,7d1b19d337d64290,7fa9c104cc8e10e8,8030e4ad635f3e39,8222da31e5136d77,87a0c31554d0c87e,89586dbe9665a85b,8cd52e32b0f9d701,8d6c25d58a226ffb,8d8f4d0d4d2ab8aa,8de6bdfda47809c8,8e0b7999fb92bc7b,8ece23e47812ad92,8f3f2d0112437f1b,8fd9eb3ee3ea6103,904122d90a31218d,910c05d0d52636cb,9110fa36bc494ddb,9157e54467f40b26,933bfd49a832763f,9611cec237b9803f,9652f268ee5117f0,96622a4a30cd926e,9b99105e28c5da9e,9cc0380f3360f1ca,9dac4d192a1948e3,9e969d33ea9b4326,9e9d74e58415413e,9fc2d634d170fd57,a05417e99afe3652,a13bfd2bc81df495,a258e0067713ec56,a77bc7059f3f7b55,a7a181f50ac2ae68,aa48da2fe368f365,ad3c198453a7d652,ad5dd45c338e072d,ad8ecc3366e8fa47,af163c42063afcf4,b0b249113f6223e9,b352209f2eb3d5a2,b35c261a22dec869,b41a6156be9442d6,b52b9ea66a42defd,b535bbf58c88e294,b55f142342d70db7,b810d85e4ef68564,b81596cb44dfaa4a,b87a3f1b150ec35f,b99262d95c981525,bbf58a2f42b71b13,bc8303755745732b,bd7243a3c286052a,becf83b9e7f9f052,beed34f93d0f1f13,c10598c7001878db,c1498fe98e425299,c422ba10a7058976,c43de5832b351cfe,c4d5e2a0c086f871,c6d517eca6de947a,c84fea0db276a2a9,c8c303f6b679f419,ca5756743db35dfa,caab1e680f4b1f42,caeb8b75e965b667,caf830779f092e30,cbc537f8884a489a,ccb9f7f0e9819592,ccd4b34b65f778ad,cd282287781a8638,ce0b8ce9ecd4f738,cf02f165bf3b095a,cfea6421fe84e99b,d1410272affe635d,d1d17ed5512a5847,d1d2e6fa1824eae2,d1ef97d94c4bc983,d1f59ee079ca50cd,d2c1e527af2ab2a0,d2d5bc8c49a2baac,d397e74c9e4d98bb,d4c9b589be534643,d5c6c83e67396710,d766b92d9b050f5c,d81d6b74b68ca038,d8902c1869835cec,dc4d1c728f188eae,dc723815715a0017,e146651d4338ae62,e355d0665830d51d,e488533212eecfe8,e4db0174100cf573,e564097b6fa4cde6,e5d9577e7105f5b4,e75362194ef18002,e7d788831c937a2c,e99a7dc55c6bea91,eb52150b17387de1,eba27559c4b30567,ecfc85abc8668c65,ee5a14e4ddef0fac,eec4640a1337f9da,eed9fb50d50bed0c,eeff9a7b796540f0,ef6fa1b534f5b19a,eff1468278d48ba2,f018f4fd60b953aa,f04cf36e2a7895df,f08afbe9ad8a1a23,f1813d701b0d1487,f1f1417e8df0d48c,f20fbd0c9e795f82,f308ed82c344886c,f3ad359003b7a4a8,f73c8cb8e8a3b036,f81d8f433f97d08d,f8b80a9ebd77a3b0,f91050cd13078891,fa6b034ae11e4577,fae542f0c90dc1f6,fb290d7aa5038fa4,fb2b49c66f293846,fcea0a86b6887749"
+  },
+  "digoxin|omeprazole": {
+    "effect": "Co-administration of digoxin with Omeprazole Delayed-Release Capsules is expected to increase the systemic exposure of digoxin.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:071b7a7835897942,0cd2c91d5a31936e,0f7b66ad76926915,134877740aaab9c7,1491bfc816101d12,3cf4832405eb6de6,4ebe61452af44e1b,5863e3a0a4e94674,596563ce403d7fac,603af39e969422f5,62e1077d809304b1,705623dace0cc9e2,71eaa11dc31f2b4f,95044a95408c373d,98226c56a1a911a5,99b093cce620e875,bc4eaea1a948db6e,c180736e3b716b7d,c1d527aa17635ddd,d55910181dcdf8fe,e455e95f3a75273e,ed516f017ac4043d"
+  },
+  "digoxin|spironolactone": {
+    "effect": "Lithium: Increased risk of lithium toxicity ( 7.2 ) NSAIDs: May reduce the diuretic, natriuretic and antihypertensive effect of CAROSPIR ( 7.3 ) Digoxin: CAROSPIR can interfere with radioimmunologic assays of digoxin exposure ( 7.4 ) Cholestyramine: Hyperkalemic metabolic acidosis has been reported with concomitant use ( 7.5 ) Acetylsalicylic Acid (ASA): ASA may reduce the efficacy of spironolactone ( 7.6 ) Concomitant administration of CAROSPIR with potassium supplementation or drugs that can increase potassium may lead to severe hyperkalemia.",
+    "mechanism": "DDI source label: increase_hyperkalemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_hyperkalemia"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0d80e568860aa0be,2d1d21e2a11fb339,a360b5a04ef8b851,c05ef30581d178b4,e428aaa0e209033a"
+  },
+  "digoxin|telmisartan": {
+    "effect": "When telmisartan tablet was co-administered with digoxin, median increases in digoxin peak plasma concentration (49%) and in trough concentration (20%) were observed.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:00553739a89b16d5,00ddae8eef7a5041,0a7c4b9076fc1b24,0a83bfe82a08d8ac,0adc84f718a9bd7b,14d8a69eec2e8683,1ac1a9abd4f9b07b,2a02cb4ae1ecca8c,2bf7f576aa183005,2c34f691b88f15af,2fc5025d784f525c,32d603a5d422238a,32e32bf957e0fcdb,359480b6b19d311f,37667e5fd9d1e61c,3e1436f5de252bd9,41bf0278fa6e5135,43bd7b1e4b295d87,46ba2e22e2158824,49263d2fafce4ffb,4befa01a81eb0184,5632224d75ca1789,5bea917fbeb30115,5e1ea3fd20b60960,64f8e0623ffc7163,68c912aa9768da07,6dd8dfe65e6975e8,6f59081dd1cda666,79127b8d86e79f0e,7f28d3ab8e864382,80648e5ad2298fc9,88ffd1ea18e57b4f,8bf7fee75495df42,a46aa1f85ced64da,ac6778dbfd1ca207,acfba59c04bddf1a,b45435277d623912,b512be80694e8a15,b9c9b3f69b3ec555,c17eb181b1eec9b6,c436cc74fc8158bb,c506abef3638fdf5,c92fc3b892902919,cb0c00d770222087,cb542048e715c1c6,cd05509ca0a8e369,ce48a55a1625e0e1,db5c74746a60b187,e7718adf12aa87c7,e89edf406ba474f9,ea8c04a217240a89,ebb7de0594f1ce8c,f086027095f82d51,f19b962ae5618bab,f967e259294a8ed7,fdc422afd3359ef9,ff30870788829d90"
+  },
+  "doxycycline|phenytoin": {
+    "effect": "Warfarin Increased and decreased PT/INR responses have been reported when phenytoin is coadministered with warfarin Other Corticosteroids, doxycycline, estrogens, furosemide, oral contraceptives, paroxetine, quinidine, rifampin, sertraline, theophylline, and vitamin D Drugs whose level is decreased by phenytoin Anticoagulants Apixaban, dabigatran, edoxaban, rivaroxaban Antiepileptic drugs The effect of phenytoin on phenobarbital, valproic acid and sodium valproate serum levels is unpredictable",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0714e33c25cacbf4,168d74922cddf03f,2862d27a6762e393,42ad767550914186,58fb1a6e679a03dc,70a8b01db5459fb0,77e1ca5cd4273e6a,79b04e492b9267e6,83c5abab70c19211,cda803310b85be22,dccc19cec341dc55,f899851d2e824400,fdd5c9939223c8b5"
   },
   "doxycycline|warfarin": {
-    "severity": "moderate",
-    "mechanism": "doxycycline decreases vitamin K-producing gut flora and may inhibit warfarin metabolism",
     "effect": "increased INR and bleeding risk",
+    "mechanism": "doxycycline decreases vitamin K-producing gut flora and may inhibit warfarin metabolism",
     "recommendation": "monitor INR during co-administration and adjust warfarin dose as needed",
+    "severity": "moderate",
     "source_id": "interactions.json"
+  },
+  "enalapril|hydrochlorothiazide": {
+    "effect": "Nitritoid reactions (symptoms include facial flushing, nausea, vomiting and hypotension) have been reported rarely in patients on therapy with injectable gold (sodium aurothiomalate) and concomitant ACE Inhibitor therapy including enalapril maleate and hydrochlorothiazide.",
+    "mechanism": "DDI source label: hypotension",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "hypotension"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:36865dc23a346ca5,bcb8b1d11d0b2ea3"
+  },
+  "escitalopram|tramadol": {
+    "effect": "Based on the mechanism of action of SNRIs and SSRIs including escitalopram, and the potential for serotonin syndrome, caution is advised when escitalopram is coadministered with other drugs that may affect the serotonergic neurotransmitter systems, such as triptans, linezolid (an antibiotic which is a reversible non-selective MAOI), lithium, tramadol, or St. John's Wort [ see Warnings and Precautions ( 5.2 ) ].",
+    "mechanism": "DDI source label: serotonin_syndrome",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "serotonin_syndrome"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:8893faf63f7583db,a79462bc44a91658,a8a4fe4c55946b66"
+  },
+  "escitalopram|warfarin": {
+    "effect": "Use caution when concomitant use with drugs that affect Hemostasis (NSAIDs, Aspirin, Warfarin) (7.6) Based on the mechanism of action of SNRIs and SSRIs including escitalopram oxalate, and the potential for serotonin syndrome, caution is advised when escitalopram oxalate is coadministered with other drugs that may affect the serotonergic neurotransmitter systems, such as triptans, linezolid (an antibiotic which is a reversible non-selective MAOI), lithium, tramadol, or St. John’s Wort [ see Warnings and Precautions (5.2)].",
+    "mechanism": "DDI source label: serotonin_syndrome",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "serotonin_syndrome"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:b5be29b6e9bf72b8"
+  },
+  "esomeprazole|naproxen": {
+    "effect": "Affecting Drugs Co-Administered with N aproxen and Esomeprazole Magnesium Delayed-Release Tablets and Interactions with Diagnostics Clinical Impact : Naproxen • Naproxen and anticoagulants such as warfarin have a synergistic effect on bleeding.",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk",
+        "decrease_bleeding_risk",
+        "drug_exposure",
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:06b70959d2a85389,07c32ecf416b4601,131fd19d881c0145,1560410dae5e8b33,1566be51613c1242,21f4118c5e9217c1,27defb830bce6d2f,311eb6e55eb6be67,3234b598d9b8093f,323892a171dffc59,3326207a11fd5653,35fcae3d65c5527a,411ae8b9016e8b97,43f79ac35960f2cd,5171e5447165fd0a,58e549727e625e30,59457d2c172bdc73,72c2cc1930e9813f,779a45db4e515397,8485ffcaa0d40616,8c9338d24f1102d7,8f250f85686f9787,95ae155bac928a3e,99b6a0d3ad903609,99d73e37a3b1e86f,a05cfcff6d865a0d,ac7384f237d597ca,ada2aa4f4b29ee3b,c3174a4ff1a910f9,c5855645871b986a,c7135324a88b91f6,d1d1008a93d1c445,d4addc0c602541b6,de8cd28de3384e86,def0f66f56239bb9,e02c503211b33232,e5591db1ad906527,ecc7e557a1242401,ee258e9ffecc3d35,f433cfb25e95e458,f7f62cd788078b3e,f936be26feb43696,fb56b5572a0f6320,ffa8731d98ce064f"
+  },
+  "esomeprazole|warfarin": {
+    "effect": "Other antiretrovirals: See prescribing information for specific antiretroviral drugs Warfarin Clinical Impact: Increased INR and prothrombin time in patients receiving PPIs, including esomeprazole, and warfarin concomitantly.",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:48ad272264e5cba2"
+  },
+  "ezetimibe|simvastatin": {
+    "effect": "Concomitant use of strong CYP3A4 inhibitors with ezetimibe and simvastatin increases simvastatin exposure and increases the risk of myopathy and rhabdomyolysis, particularly with higher ezetimibe and simvastatin dosages.",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk",
+        "decrease_drug_exposure",
+        "increase_bleeding_risk",
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:036be0fe02bb89d2,0d111021f3236a9e,1787acf71d5a2be8,2e849d0b2b90be1c,2f3af98f96acaa1f,2fb6441c734eb1d4,466498e62fa723af,4a0a61cddc7a1b02,4b261f843c2c0c7c,4be04284638def33,4ddd232a2ef2b2eb,4e08898fb628d4a8,5550451cb842ddab,5581378903d4a605,56550839c21ddef0,5ad336c58d4ecf03,5c225f4a20cbe25b,7512a3d222415005,7849bee8db8721ea,810fd7acffe717ac,8b2ff382260dd5b5,8e40e922cde3b002,90a72672a688cde8,97b93edce0b68204,9d6bfb5a22677be1,a508a40771cde4c2,aa25f8f86cd7d6de,aef0f2a589e7fcf1,be18ed7d632daa4f,cde21a85069e73c8,cf85fd6fbdbc121b,d3331276dde780fd,d5ffd35ce02cfe6c,d8563ad220739e09,dab4953c1d7e90e0,e4805a962a6b5a25,e51ea66f1a21e910,eb5f183abb702445,efbf27c87edfd651,f51d732301bb23ef,f524f0c61ec1141e,f5bfd4ab4a88a91a"
+  },
+  "famotidine|ibuprofen": {
+    "effect": "Clinically Significant Drug Interactions with Ibuprofen and Famotidine Drugs That Interfere with Hemostasis Clinical Impact: Ibuprofen and anticoagulants such as warfarin have a synergistic effect on bleeding.",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk",
+        "drug_exposure",
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0316ac0c7742ae97,05a654c8cc3a6ea3,06c8d6803c994874,089bede5edafaaf5,1213c2a8b73aa72f,139eba2a9d7cdca8,16eff09f741c7617,17e538df803765b6,2461ce51e4069257,2807ccb90c77f2eb,2b3a29cd2f0a6ad5,31cce65a5a8f9ae6,32180be5734f36a0,323b38226fbf266d,3cd5ae3cccbbdb2a,3f0d5e6872aab9ed,43c4d6ef4a95dd41,4ae76f74336a0ca7,574f47a6b23815e8,59b15ff2176fde37,5a5910ac8908ae12,5dbe9a1c42fac7d2,6269f24b2e1a18cc,63ae57bd9bf83566,655a3ffed4f3d4bd,68fad34fdbe624ec,6c8b079d009e6721,6d50b805a39348b7,6ee3ecb061bc4c02,7298d92ca33301ca,72dc1bf125830e7b,73a88b0fc14388d3,7584151b6ca8bb01,75e3456123b93dd3,760b3a30eec0e88c,79bc6930edfa9d60,79dca7b29e39c073,7a656e5f522d8f70,7b00d9f173b27752,7f54a15e252216cd,81d4ed2e5acfe8b9,88eac8a4a74fcc09,90f30bf066ab2a54,941c28242f885fc1,951446d2792dfea9,9784a517b9e2ab9f,981e7cc9df9f4747,9bff255d07adbdd6,9c54dc8cd93908a0,9ef52867f6eac02a,a08f29b7fcc386f0,a839dbedbd3fc2de,aa0efe8a670cd3a8,ae673eb027a6b7d9,aefae89f510b4e71,b376853cb43a1a9d,b4eae1b11819efa0,bcaeb619704c7a7b,bdcdad438cb82463,bed8d9ef843f1715,c4eb08fbbdc54cbf,c5f643f4d8d99c2f,c7dec0a79b7a35cb,c8ae42dacaa4223e,ca55a6020fd44863,d27d0ac7db83ba6e,d408c838eb7455f3,d87a3f5637a754a1,e040ceadb9d3a58c,e076a0bc0648f2ab,e35071919277bb5f,e6734f6fdcb33572,e78762596b0d3401,e8aae1a5bddb2911,eae9fbcb30620fc5,ec7d6ffb25e2d356,efb9454f3ca5d6bf,f394d0f84d0a6a49,fafdb15c88dcf0ff,fe3dc152a607361e"
+  },
+  "famotidine|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:aa9bc5de5125deac"
+  },
+  "famotidine|warfarin": {
+    "effect": "Clinically Significant Drug Interactions with Ibuprofen and Famotidine Drugs That Interfere with Hemostasis Clinical Impact: Ibuprofen and anticoagulants such as warfarin have a synergistic effect on bleeding.",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0c7d4a13565f8254,465ffbf558bfe1a3,4b7aa877d1c85f6d,55bc1823d3399fc2,595bde7cd7bea739,5b6bdf41eb943f4b,6776f03759cc02ba,71ee82abb23318ae,7b8b38eec587c45f,88dbe5a741cad242,9abfe9e257006cb4,b14e509f86cdaee1,b174f9e93bd9c7df,c9092e8ce9cae2b4,cdec9c395c5eb7c8,df63193f7422889a,e33335d13cd95755,e4f2d74e1003718c,ec5e6f20b7132382,f1e179fff25b426a"
+  },
+  "fenofibrate|glimepiride": {
+    "effect": "Concomitant administration of fenofibrate (equivalent to fenofibrate 200 mg) once daily for 10 days with glimepiride (1 mg tablet) single dose simultaneously with the last dose of fenofibrate resulted in a 35% increase in mean AUC of glimepiride in healthy subjects.",
+    "mechanism": "DDI source label: drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "drug_exposure",
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:053299b7660fc00a,102087d262c8bb91,122828178a93cf47,14a3c07373b4a2a1,18779a30fb96d9f6,239f9e9f9c162e7c,2a83a8aa4d44c01b,2e6d2917318c3e79,34d4e01695d9a3e8,3b76ec1fd02fcd45,603e51426c616970,6bf359041f56a855,7996298ce786742f,89db5b05524305c7,8b320ffe1123355b,956a4bf3a3c9b613,9c8aaac7203cefa0,9e7e729a0728e83d,a0d9ae490f9ac39a,a99ef1a8a980d001,afbf905f100403d4,b07f43aa18451dc5,c4b926802c394647,ca5ef1998c2a9c97"
+  },
+  "fenofibrate|pravastatin": {
+    "effect": "Concomitant administration of a single dose of fenofibrate (administered as 3 X 67 mg fenofibrate micronized capsules) with a single dose of pravastatin (40 mg) in 23 healthy subjects increased the mean C max and mean AUC for pravastatin by 13%.",
+    "mechanism": "DDI source label: decrease_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "decrease_drug_exposure",
+        "drug_exposure",
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:015779772a260623,04741138bbf21834,08a3108f7ad5e6ac,0c8fc7f4de3c5bb6,0f3d5d243fc5dbec,2029ad27518f596c,24e43f4fc07bbbdc,45c3f34d7cd7ca8f,537de76ccb8ae596,69e040fd923fcced,6e3b4df59299717e,708f3e5fba0129b8,784154b107987bf6,9e9e5a192bb105a9,9f25483bc0ddf6ff,ac3c9e1c163f2f33,bafe19a74aa11f97,bd04330e0254110b,c06dc432dff5a48c,cfeeac5cfc0a4b65,d2574d855d3e37a7,e0a8dba99e00185a,e5b5afdf51e15723,f073990932f1c30e"
+  },
+  "fluoxetine|glimepiride": {
+    "effect": "The following are examples of medications that may increase the glucose-lowering effect of sulfonylureas including glimepiride, a component of DUETACT, increasing the susceptibility to and/or intensity of hypoglycemia: oral anti-diabetic medications, pramlintide acetate, insulin, angiotensin converting enzyme (ACE) inhibitors, H2 receptor antagonists, fibrates, propoxyphene, pentoxifylline, somatostatin analogs, anabolic steroids and androgens, cyclophosphamide, phenyramidol, guanethidine, fluconazole, sulfinpyrazone, tetracyclines, clarithromycin, disopyramide, quinolones, and those drugs that are highly protein-bound, such as fluoxetine, nonsteroidal anti-inflammatory drugs, salicylates, sulfonamides, chloramphenicol, coumarins, probenecid and monoamine oxidase inhibitors.",
+    "mechanism": "DDI source label: increase_hypoglycemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_hypoglycemia"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:083b00564a4c51ed,083cff1a0ecf9c1f,092df8e0a7c82520,0bacc5fc91aa031e,12912e4d0f9d5918,13daadd13c21d52c,140b46f246f1711f,16e9f8b8553211a4,1935c10c23f2dcf5,196d7665db381ded,19f7d81e39f364ca,1a13f12025bcfdf0,253643b2abaa85f5,2815f8ace98bf233,2ac994c274fc1c08,2b3414440faa957d,2beb0102d2c9e2a2,2c04a9ca39671313,2c994399b473b9c4,368b05c5eb776458,3a28d0bd98b301c4,3e7499bd830c7968,42f627954879dd18,4706bf02ab4b0e5c,4770605c1a083fd8,493a6b25ee78149c,498c169257e569da,4a7fc3e4e202c5dc,4d1949e3f03a634e,574fae3023b6185b,57911601a9b20219,5b3edf337e429397,5cc5a10efeca8466,67098599a97334a5,67a97e57c27c8bc6,6a1d8175b1e62b68,6dba290584915823,727e062f792b451e,77a4a9c81ea4a70f,78fc655b9a302c92,7c288e936bd6086b,7ccfd64f8c9538a0,7f9abc5d968b8a7f,8490c80398a1fb4e,854e2c2f727b088c,884234ad49682ddc,90a6dbe439fb559d,927830a357b94fd5,9363e9b92ad0d5c1,9659d157e50b578b,99b34d539bb1d2fe,9b2aa33f5c83f99d,9e965d8c4751c075,a88c368f40afb0d4,ae4e54c127d7c006,af056233f3aba5e1,afec5a5463fab2a9,b11079eabcab3668,b2db951ba381d975,b41fec6b0ab81e0a,b660efc1a0fecf2c,b93230014d0ae078,badb298606d780a0,bbf29b1f3e28da33,c000c8f1c4d00cf7,c321efd8460d8a40,c57c395e3f97fb7b,ca5641f4770d24e1,ca801fd0a8a42a22,cb42411f666c3059,cc57f7d32992ac43,cf8b40ea9ee12c92,d133c8f813df638f,d415a23792f0fc11,d5b7163bf82dc042,d8ad8edcbad43cd5,db2ce4b83525d3fb,dcdb18d3ba1b8a8d,ddf04cd76e1810e2,de7691e0d32b2c05,e5a15b632670bebb,e790c590172247fc,e9c40537a2aa1913,ec3d7c724c67f0dd,f346d7c086c5e4e0,f62b9d90cf996d90,f9be4d9bbdc5f23f,fc7deaa75db400f4,ff7a3528eb0060ba"
+  },
+  "fluoxetine|insulin glargine": {
+    "effect": "Table 3: Clinically Significant Drug Interactions with Insulin Glargine, U-300 Drugs That May Increase the Risk of Hypoglycemia Drugs: Antidiabetic agents, ACE inhibitors, angiotensin II receptor blocking agents, disopyramide, fibrates, fluoxetine, monoamine oxidase inhibitors, pentoxifylline, pramlintide, salicylates, somatostatin analogs (e.g., octreotide), and sulfonamide antibiotics, GLP-1 receptor agonists, DPP-4 inhibitors, and SGLT-2 inhibitors.",
+    "mechanism": "DDI source label: increase_hypoglycemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_hypoglycemia"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:12167be8bfe8631d,40b64f3517cfd756,6f22f96c0908acdd,c1693f186861fda5,d09dfcd7bbe42da5"
+  },
+  "fluoxetine|paracetamol": {
+    "effect": "Examples Quinidine, fluoxetine, paroxetine and bupropion Inhibitors of CYP3A4 Clinical Impact: The concomitant use of tramadol hydrochloride and acetaminophen tablets and CYP3A4 inhibitors can increase the plasma concentration of tramadol and may result in a greater amount of metabolism via CYP2D6 and greater levels of M1.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:06f03d48b749e2ab,0f4ccf9f2a8effa9,30bc1971568aba46,325637fc044aa6d3,328909e5356f31f2,3b833290ab4cb08b,4e9710e046ea1577,4eac5b4dbd2ffa85,59db4948ce88595f,a0fe50ca4927489d,a6aafd9c1fd3884b,aabd9c767386769c,b3f47eeb29b61c70,b4fab740112b4199,c56dfe5fee2dffe9,de41fcde3376de87,ea65c6b33277343d,f5ff7943ed683d66,fafa33f32a43458d,fb2e5250bbde0a2f,fe8aa26ca26dd70b"
+  },
+  "fluoxetine|phenytoin": {
+    "effect": "Anticonvulsants : Potential for elevated phenytoin and carbamazepine levels and clinical anticonvulsant toxicity ( 7.7 ) Serotonergic Drugs : ( 2.9 , 2.10 , 4.1 , 5.2 ) Drugs that Interfere with Hemostasis (e.g. NSAIDs, Aspirin, Warfarin) : May potentiate the risk of bleeding ( 7.4 ) Drugs Tightly Bound to Plasma Proteins : May cause a shift in plasma concentrations ( 7.6 , 7.7 ) Drugs that Prolong the QT Interval : Do not use fluoxetine with thioridazine or pimozide.",
+    "mechanism": "DDI source label: avoid_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_bleeding_risk",
+        "avoid_qt_prolongation",
+        "avoid_serotonin_syndrome",
+        "increase_bleeding_risk",
+        "increase_serotonin_syndrome"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0106b99fdddcd06f,20ed1b8e7b2a0bda,21f6785f1a31117b,4d24921591ca5df4,4d282311ce1259d6,6973b600a7e25403,6f21ffbf24702fa3,6f82d810eb5c4be9,7d4b92418d4870ab,b99a9f72d5ea93f4,bbee8827110596a9,c256e2f250305ef1,c52bea3d4ad28fc2,df35049898a222f6,f23a08e3cb1cf755"
+  },
+  "fluoxetine|tramadol": {
+    "effect": "Based on the mechanism of action of SNRIs and SSRIs, including Fluoxetine, and the potential for serotonin syndrome, caution is advised when Fluoxetine is coadministered with other drugs that may affect the serotonergic neurotransmitter systems, such as triptans, linezolid (an antibiotic which is a reversible non-selective MAOI), lithium, tramadol, or St. John’s Wort [ see Warnings and Precautions ( 5.2 ) ].",
+    "mechanism": "DDI source label: serotonin_syndrome",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "serotonin_syndrome"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:002635f618d23d44,00581b99e3ffd6a6,170f37ba8267d4e0,1a846e966b17e41f,32a94e2e4c039568,3ef7de1be70e0a68,463258999cb5963b,6f8f2ea70683229e,90c4f2da0fbe54ec,b6e1eb5c8cd7699e,bd55528a4b41b3bf,d244f2cf03231652,eaa3ac30f2b47aa5"
+  },
+  "fluoxetine|warfarin": {
+    "effect": "Anticonvulsants : Potential for elevated phenytoin and carbamazepine levels and clinical anticonvulsant toxicity ( 7.7 ) Serotonergic Drugs : ( 2.9 , 2.10 , 4.1 , 5.2 ) Drugs that Interfere with Hemostasis (e.g. NSAIDs, Aspirin, Warfarin) : May potentiate the risk of bleeding ( 7.4 ) Drugs Tightly Bound to Plasma Proteins : May cause a shift in plasma concentrations ( 7.6 , 7.7 ) Drugs that Prolong the QT Interval : Do not use fluoxetine with thioridazine or pimozide.",
+    "mechanism": "DDI source label: avoid_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_bleeding_risk",
+        "avoid_qt_prolongation",
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:00e408b76b12f62c,0e0e6b3c3e0d653e,189e3eff5bdfbeb9,6312ae9d99794fbc,66df9d786dc59533,820884f1522b188c,9846ec4ce8f4ca67,c7868b210e7b6c26,d1cfc1ab91c6cea7,d621affe42dd04ac,e396efffdad3bfc6,e5c11628d70ddc28,e9de83e9ff8b6e65"
+  },
+  "furosemide|hydrochlorothiazide": {
+    "effect": "( 7 ) Dual inhibition of the rennin-angiotensin system: Increased risk of renal impairment, hypotension and hyperkalemia ( 7 ) Valsartan No clinically significant pharmacokinetic interactions were observed when valsartan was coadministered with amlodipine, atenolol, cimetidine, digoxin, furosemide, glyburide, hydrochlorothiazide, or indomethacin.",
+    "mechanism": "DDI source label: increase_hyperkalemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_hyperkalemia",
+        "increase_hypotension"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:16da3a248af69131,c85ad9abf7636dcc"
+  },
+  "furosemide|phenytoin": {
+    "effect": "Warfarin Increased and decreased PT/INR responses have been reported when phenytoin is coadministered with warfarin Other Corticosteroids, doxycycline, estrogens, furosemide, oral contraceptives, paroxetine, quinidine, rifampin, sertraline, theophylline, and vitamin D Drugs whose level is decreased by phenytoin Anticoagulants Apixaban, dabigatran, edoxaban, rivaroxaban Antiepileptic drugs The effect of phenytoin on phenobarbital, valproic acid and sodium valproate serum levels is unpredictable",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:03df66c52c123969,0ba9b1c674dce236,37507f88fd919a51,527cd3f9c1a2b9a6,5cc472fc54b77852,66dff4ea05a5b9e7,ac52fd555ad62377,b3a46133e7b2f2da,ba271c878aca913a,cfaab1d3f716f08e,df9c35a0eedf87b6,eac0c582eb67ebd8,fc5f4409090ad7d0"
+  },
+  "glimepiride|pioglitazone": {
+    "effect": "( 7.4 ) Miconazole: Severe hypoglycemia can occur when pioglitazone and glimepiride tablets and oral miconazole are used concomitantly.",
+    "mechanism": "DDI source label: hypoglycemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "hypoglycemia",
+        "increase_drug_exposure",
+        "increase_hypoglycemia"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:2241a2b209ff7a33,69f299dbc4977104,d045a9b99ef40471"
+  },
+  "hydrochlorothiazide|simvastatin": {
+    "effect": "Amlodipine ( 7.2 ): Limit simvastatin to 20mg daily when coadministered Increased exposure to cyclosporin and tacrolimus Increased amlodipine exposure when coadministered with CYP3A inhibitors Hydrochlorothiazide ( 7.3 ): Antidiabetic drugs: Dosage adjustment of antidiabetic may be required.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:02ac3c9fa15566ff,1b2f6f613e00748b,334cf03b27b849fe,84f0970bd83b33de,b6f7c05b1689d83a,b788cb617f389501,be796134c2a90725"
   },
   "ibuprofen|losartan": {
-    "severity": "moderate",
-    "mechanism": "NSAID-induced prostaglandin inhibition decreases renal perfusion and antagonizes vasodilatory effects",
     "effect": "reduced antihypertensive efficacy and increased risk of acute kidney injury",
+    "mechanism": "NSAID-induced prostaglandin inhibition decreases renal perfusion and antagonizes vasodilatory effects",
     "recommendation": "monitor blood pressure and renal function; ensure patient is hydrated",
+    "severity": "moderate",
     "source_id": "interactions.json"
   },
-  "ibuprofen|rivaroxaban": {
+  "ibuprofen|phenytoin": {
+    "effect": "The concomitant use of hydrocodone bitartrate and ibuprofen and CYP3A4 inducers, such as rifampin, carbamazepine, and phenytoin, can decrease the plasma concentration of hydrocodone (see CLINICAL PHARMACOLOGY:",
+    "mechanism": "DDI source label: decrease_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "decrease_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
     "severity": "high",
-    "mechanism": "NSAID-induced platelet dysfunction and gastric mucosal damage combined with anticoagulation",
+    "source_id": "DDI_2026:48d90579781c63bc,d4d64d67d5bd7e3f,e8460dc5f428f0be"
+  },
+  "ibuprofen|rivaroxaban": {
     "effect": "significantly increased risk of gastrointestinal bleeding",
+    "mechanism": "NSAID-induced platelet dysfunction and gastric mucosal damage combined with anticoagulation",
     "recommendation": "avoid concurrent use of NSAIDs; use paracetamol for pain relief if appropriate",
+    "severity": "high",
     "source_id": "interactions.json"
   },
   "ibuprofen|telmisartan": {
-    "severity": "moderate",
-    "mechanism": "NSAID-induced prostaglandin inhibition decreases renal perfusion and antagonizes vasodilatory effects",
     "effect": "reduced antihypertensive efficacy and increased risk of acute kidney injury",
+    "mechanism": "NSAID-induced prostaglandin inhibition decreases renal perfusion and antagonizes vasodilatory effects",
     "recommendation": "monitor blood pressure and renal function; ensure patient is hydrated",
+    "severity": "moderate",
     "source_id": "interactions.json"
   },
   "iron|levothyroxine": {
-    "severity": "moderate",
-    "mechanism": "iron supplements form insoluble complexes with levothyroxine in the gut, reducing absorption",
     "effect": "reduced absorption of levothyroxine, leading to hypothyroidism symptoms",
+    "mechanism": "iron supplements form insoluble complexes with levothyroxine in the gut, reducing absorption",
     "recommendation": "separate administration times of iron and levothyroxine by at least 4 hours",
+    "severity": "moderate",
     "source_id": "interactions.json"
+  },
+  "levofloxacin|warfarin": {
+    "effect": "Elevations of the prothrombin time in the setting of concurrent warfarin and Levofloxacin in 5% Dextrose Injection use have been associated with episodes of bleeding.",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk",
+        "increase_bleeding_risk",
+        "risk_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:008c9d211e31d6f9,00f079386a5e18fb,029ce01f156998ec,034b8a8c561903d6,04c29e56c3aa1aec,04e881466aa9e28e,07591b6a396a3184,08d2ceb9c2d6df5f,09108116d0a8a6b1,0938bcbf446aa2a0,0a14fb007d9f765a,0b73b2a1d2c233eb,0c0883eeee9902b2,0cddbf6201762cce,0db75d5e9542a71c,0e55f20b2eef0d63,0fa7e120d89678db,102eb860ac022036,1209a3acee3ab8c4,128dc643b34cc33c,132e8db999f3db07,13683a5b07a820fc,13d268c514deae43,151562912f1e303c,153ea056da28428b,15d3c3c060ac1c1b,16187c81009a0e84,16b1e053a3d47e00,193b4ade427205c1,19c48ddcee45325a,1b44908b6a987342,1b7260c95cd66d5a,1b90c47629d79e2c,1c974bdeaf95f838,1dc2ff2381fd98de,1eb1d9109fa6b8e2,1f1a256365ead6d5,1fa88a632910289b,20359688af147422,218e3b52168bfdcf,22f07d9f7cc8d3fa,23fd85de22e7acfb,2436e02d4e1f8eb2,2536616708349eb1,2566170027e19362,25724f5882561618,26e205f8e427ce82,27bfd169e9a3b8f3,2b36e5377852dba8,2bf512fb0d6d343e,2d80b95205764a9c,2ebddb5cd6b7a138,2ee5d1d3d8f8b0cd,2ef98ef3ac82e34d,2fffbfa5e561e5c5,3057ea276e481dee,309e7e31479ef230,3184751907bf438a,343445fb3f67daf3,3502b0e60c0587e4,3683526617ce18ff,37b8c41e3a106593,38fe7c81d7a59745,39b5fac995ec5de6,3a9234af8f1f7458,3d326e24352e7620,3ea04595c2f0b660,3ee491a7dc68366e,3f283606b4665a88,3fc8bec907dc5066,3fd6c7971462357e,4142331ae19235d3,4170fd20ec8ade2e,41c09fb1dd21a1ba,42e802c3db02f2ed,43862dccebf09be9,4631620088a2aa30,47710192faa7dea0,481907bed2eb1f89,48ac26945bd80a40,49018e2af64c7a85,4a965b6af4aa865e,4aa5c39dc427933e,4e0cac23eecd8aa9,4e71dfd1c8173278,4ee789b9c97c6f04,5119c1b97c45160b,523a316c8f8052e4,52ef40a0ed77d8ae,56fa068da63c0f52,5730fa6ea9d256cc,5797dac29ae2c08d,581f9c0e43230b67,586898da233df762,594d32ca8c4a769b,5951a0d6fd8d5079,5957deaec1d21f94,59b40cede7a53759,59db7971670f2013,5b993de05c5cf6ff,5c0e77278e894161,5c121d4b6c72e7c0,5e359cd23eca6b7b,5eb2e7466a8829e7,5ec0e3da875ab52f,5eea926249312254,5fcacfc7c084cdbe,604c3db8e51ebdfe,62b1e256b098a7e0,62dec6b1d4657831,633e2f8fee5671e3,639b4ea0e290b58e,63c9935e7f7ad384,64d1c3a3e65e820c,65ab9208d77a8ea3,65b7ad4711facbd0,6670d8c6d2778976,68019d98bdbfea23,6a77127bdd46b669,6a959e82ebe87ab3,6afca11fe5db7886,6b0a61410ee239a8,6c03e54473439a32,6c166ce2c868d934,6ce3423415d20ac1,6d88e3d4ff19889f,6e47d3214aea37fd,6e666fb803fa2cf2,71d080e81b7360e2,723098f0083795f6,749a4bd7fdc9193d,74b8cb4295c062da,755dda9ae9f433a0,769c50495c7fdcbe,7707d46b11ab5d81,77cf0678193243e5,79a25d9cc3c639f4,79bd412a58005f85,79e0fc85d16408db,7b8a537a75bfaba5,7c2030ca87545c1a,7cd53dfc3fef9062,7ceb5f765f7306d5,7e01568f5f6aa7f0,7ed8f3d8ebdb6ea5,81295ca152ed8485,81cd1d9f80be74dc,826213ff662ba258,83621ea66cb26ab6,83aa4729dd8490fa,847d7f02ff972289,849b6280740fa1b8,86a27b1be1e083fd,8722e448801219df,878a55e51c589492,87dc70fccbe55ee8,8811e4cb38566847,88e675b94ba6395a,8bfed2d14d2ff6f4,8c8206909ffed4e3,8e1345c35e041860,8f38edd1e84d99e6,909c32175a25e37c,9102dd5575c9864b,92956d480120ddca,9372925d887d7ad8,94c7bb0b5ccbcdaa,95605da58cf6f76a,95adfac7a31fd2d2,95c8f1a328776970,960234d2b19f6df2,97002066fabe3210,9931ccd118020de6,9b880186272c81e2,9b9e6dcc2998f301,9bb4a9dd65a9cebb,9d32b36adae914f8,9d7cea855e4f0522,9e6e56132e06a051,9eed80e45ac1b62f,9fd108833b593cce,a10788da24a4791d,a371064937711f18,a383a2c13a5a36f5,a3d3897d87690f6c,a54dc25f04068159,a6873581d6531d6b,a7c1d3f35dd7f6ae,a7e6c67924f9134d,a80fd8b3d77030dc,a895fdcf3cdce4ce,aa4d140f2bcae0a0,aa69c8b6e8be2921,ab1c7ca227141a2a,ac28a9130bcfd3e0,acc6016ad40c7c1f,ad935dab8689e24c,ae6fa98761000686,aeb4064a93be1b66,b0890e945251687b,b2461918b327f909,b297e118678e1ed1,b2a5345c683803da,b360c0987f17d005,b422c8df184812ad,b4559cae1ae0ea85,b53890a72cc4356d,b7c26e06dcb7665f,b820d0e33aa73e1f,b985aef20daeebc4,bad88d774f80ce34,bd5cbba2575c21a5,bde18a5975b1fc1d,be0274d355a4ce2b,c070fd583b9c6082,c08c5f9bca6b2e43,c0aa54a6327f05e1,c0b007d42a0724a6,c0b4681eae317828,c1da3b1605c3dca8,c30a332aee7ed5f8,c3ea1f43bc8d1a8d,c5be30faa1384736,c866d9c3520072c8,c8a23cf705bf0c9c,c92541dd8a1510a8,c9c46df74c7fe0d0,cad3640edf977707,caf495e2321044df,cb2f1970fb67e9b0,cb34378e2e825156,cbc1c436bd3bc4ca,cc834ae669d4d88f,d0dc4144a1bc0b3a,d116f342048e6172,d286fc91e6cc13de,d2c49f2713cec578,d3756748e6a44d69,d652b10d1430b052,d6f08a23430360ad,d72580c5abc5283a,d775cdef8d5f0430,d9648fb9dd17bb34,dab1df5ec08ed05d,db56c97722fcfb9c,dc0860c2f2ae8c4f,dc369510571d55e7,dd12f757f6ca010e,de8244d5f400ca88,ded22cf481c6e0f7,df8421f47cf167e6,e07e938bc5b08503,e110ccf160fc54e4,e26f207666f990fe,e2bb36a8e79494f9,e31e7df3fae098d7,e377832e29a73419,e3d0e8a34fdd32da,e4e28490f44ac2d7,e5386e7746a021bb,e6b7ecba202c2e71,e6ce6e350df3cddf,e6f03baab0c54db9,e8042c87a7ac7352,e806574153f06332,e9514c754bebedd7,eabaf8fee1e83c6b,eacacbf425d4d6aa,eb3671b5656498c8,ebf60e5d819daf69,eec2a45d7760e54f,ef4171061ef315fd,f0742e013c2259dc,f2de931c61b5fb2d,f3038ae9d8dee807,f35c0fd53fb34ce8,f404f4534a4967d9,f4ae51523f143bcd,f4be68a99214bf1f,f75f7f6329ef9e4e,f979e1baa9ebb695,f9c02c917d980a71,fbf60b8b866e6441,fc88154eb4edbe24,fd62e0e228a1426c,fda3778872ccd74f,fec0763318b818fc,ff45a90c5b936925"
+  },
+  "mefenamic acid|warfarin": {
+    "effect": "Intervention: Monitor patients with concomitant use of mefenamic acid with anticoagulants (e.g., warfarin), antiplatelet agents (e.g., aspirin), selective serotonin reuptake inhibitors (SSRIs), and serotonin norepinephrine reuptake inhibitors (SNRIs) for signs of bleeding (see WARNINGS ; Hematologic Toxicity ).",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:5efcc90f81cfb4f4,8c4b47b4c317cb40"
   },
   "metformin|contrast dye": {
-    "severity": "high",
-    "mechanism": "contrast dye induced renal impairment increases metformin levels",
     "effect": "increased risk of metformin-induced lactic acidosis",
+    "mechanism": "contrast dye induced renal impairment increases metformin levels",
     "recommendation": "temporarily discontinue metformin prior to or at the time of the procedure and withhold for 48 hours after",
+    "severity": "high",
     "source_id": "interactions.json"
+  },
+  "metformin|sitagliptin": {
+    "effect": "Insulin Secretagogues or Insulin Clinical Impact: Coadministration of sitagliptin and metformin hydrochloride extended-release tablets with an insulin secretagogue (e.g., sulfonylurea) or insulin may increase the risk of hypoglycemia.",
+    "mechanism": "DDI source label: increase_hypoglycemia",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_hypoglycemia"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:46b47c7eccf2cd1c,86c26dd74058dc24,bcf85fee6bc0a760"
+  },
+  "methylprednisolone|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:a8d665ae899984d7"
+  },
+  "metoprolol|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:4afa2a8083c62ef5"
+  },
+  "metronidazole|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:3333cc0260e91d85"
   },
   "metronidazole|warfarin": {
-    "severity": "high",
-    "mechanism": "CYP2C9 inhibition by metronidazole decreases S-warfarin metabolism",
     "effect": "significantly increased warfarin levels, elevated INR, and severe bleeding risk",
+    "mechanism": "CYP2C9 inhibition by metronidazole decreases S-warfarin metabolism",
     "recommendation": "avoid concurrent use if possible; if used together, reduce warfarin dose and monitor INR closely",
+    "severity": "high",
     "source_id": "interactions.json"
+  },
+  "naproxen|warfarin": {
+    "effect": "Affecting Drugs Co-Administered with N aproxen and Esomeprazole Magnesium Delayed-Release Tablets and Interactions with Diagnostics Clinical Impact : Naproxen • Naproxen and anticoagulants such as warfarin have a synergistic effect on bleeding.",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk",
+        "decrease_bleeding_risk",
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:03bf00588d6d74c5,03cd746c554a36c5,056cd17cca20d5c4,06a7b17cc587439a,077f9a86c998d416,0802d0d6de3f555b,097a349a1d627f71,09b67984a470e9b5,09ce5b63aa42e591,0b091cf8d5200dd5,0bf4b57d0e862ebb,0df976216437a7a0,0e276f7a6267d19d,0efd9d289d342a62,0f4e1dcd589cf00a,0fc4fc5eb723f5bc,112858499ec2912a,114629f2cdf86e82,120d052f1a9ce53f,12d2f0edd246079f,130c5cca037c18e8,1428df38befe659e,1437a77390ba813c,144808907ff30757,14b2567567a3b1c2,15be0115e6cec374,169808b4ca445d23,189eeda497f8850e,1c57537753f65ae5,1cf22c6a130d09d5,1d7d9734323c04d0,1fcb0ca557938929,212ae2c135cda2a5,2151a6985f5ad3f6,223c56a31ef65d49,2257fa2ec2cb41ac,22c1ea442246c11b,22d486a8134408ed,230bcd13c45f5790,2452c766a20b393c,24c7dc85347e66a2,257085517f83b1d3,2619da75698b6a32,26677b1704cb01b4,2712251f54cc2fa2,27123665a1a262ff,2787aeef62e05102,28a8fddad6d1e11f,28be0ad449235eca,293de776e779ce6e,296417a8860a7af9,2a476910f915f15b,2b996f2f074e27af,2bc00aabb1ea7164,2d80cada98b53cee,2d82feb7da2ff229,2e7b277d2986d58c,2f571dfb1e1e3e63,30a3a1c2251d85b6,3376c74714e62ba3,33c344b731870ffd,34bb9afc355999e9,34c1c0ce30c76e0b,352b4d2735736cc6,36c36de769445f53,379cede67c1bce10,3869f9984060e142,387e130c0c71dbdf,3a6b4deb077b4be1,3ab9169e1a998129,3abd9d514eb171d4,3b8fa5899b82dd3c,3be1f6ff47745f49,3dec6d60d152722a,3f8d059168f3e86a,3fb891e2bc1fd70c,404b684423ba5516,40765531df5e2bdc,40c4242952cc6af8,40f3672c2fc48fe7,41922574586595b7,42323deb2f7044ee,4270a79029f1d26d,430f6116d1dbab6a,43297d1990598ad7,44367ae90e92e707,46b9d8a3b261790e,474b26bca58d64b9,483cadde0a53ab33,4845df3d53bd08a6,4848c4e9056e3b21,48fc39538d403861,493bee5be010fa98,4a2d15bf731753c1,4a977e3756902824,4ac896c7d216dff9,4c2a613c636cdaa7,4d99271bbc597d67,4e2d44e3b6338047,51037747bdd279a8,513077ede41d7256,5285a406fc1e148c,5305b35358fa77c4,535cd8e7f019db25,541525fee218a771,543d8da84004cf8a,54ae01958cbfe00e,557d0730c5414278,55ae9e00499db4e4,55c236ba1e1b7a10,5644c863e4ec96e9,5770c2de11e2696b,5abca672ea92f6d2,5b226ea19a6ae9aa,5b3fc2b946c91014,5b41ddd3c9d2fa17,5c87d176221ec78b,5d30ecd4e7a8721c,5e33210cdd06d706,5e41b544241ab9ae,5e5d39880d54c13f,5f14c4b26a8d069b,5f5da77a5f9a6853,5f614ef7f6154ad3,61317a867c5e0162,640fb5d4beddd756,646c591808706488,64d9462b0269086b,6570241dadf9e99d,66ba356f1e32a96c,67eb777c28d80303,6b2af16df2f88a8a,6ec7bf868587c9da,6f7154dbcbf01695,7147211f09941cff,71a3176f14393c62,71efdb65f25338de,721152d2fa496a50,72598ad2c557ce11,73179aa5ab59aaed,742a1d3328895e3e,7455d0673c8fffe7,749c23728f0a1803,74f0e55dc09c39fe,76be9ed1e90814eb,77b55972122fcf2a,77dc3ea18a5bf887,77fe68ea98822a62,780adc6c7d3f3a4f,7839b71e2f4c3078,788b0328d34fb428,788fddf529915993,78fc851b176fb412,798254e2200404d6,7aed410337e80c73,7b41a1b2a94a2f81,7b58123ceb59e66a,7bb0df6cde63ff59,7c649b9e3e07b4a5,7ce3a2d1d7c395ba,7d11965887ffb0fb,7d64a4cef790ef58,7f190249dd9eeace,7fd0320c1491cd64,804bb109c1a6b73f,81248c1d4ac98bd6,813afe5993121ea7,8190a95ac18d7d58,82442f63bee752ed,8245f81d524e2292,82a89629c280b4db,835048e7af9133d7,838fe980f188b3c8,83bf4b19600152de,867e02473c113ce7,8707850199d61a0f,871c328e0f069de6,87c65a83d1bb6adf,880876311fbba219,8862ee618660999f,88dcc8ffd99f7eeb,89ac9c15e23c1e0e,89d182604ca1b2ea,8a410cc71097df46,8b60e5d73ad9b3c7,8bbd1cc1fbdb5607,8bd49dd0a835b5b9,8fdeac5b0f915c94,8ffe6ced6f237e2b,902659852bd8287b,912a91806b46a55a,91bb79b432def6da,91f0d861ada4f889,92d46804d1dbd264,955235a95cf8158b,972fad141df072a5,99ce4cc5665aff12,9b62384a257c3580,9c4517cc1e2422fe,9c4d24c93d61e1b3,9d422f4731549b4a,9e89ab00265426dc,9f63ce18082abb78,9f7f4900abab86c1,9f9191534b32a8d1,a2bbc12646f6ffaf,a34e80e6817f8b9a,a38fddb3b535e81d,a573f74185e785e5,a5e700c1bc9bbefa,a69539494c6be2b3,a9f5bcb7cf0b4c60,ac0a08f70cf5386f,ac0a7c849cfffd43,ac98d5b41b82ae45,acdcc58eaf7704f3,ad882f200f687649,ae537cb7c086b501,b18390547bf68b0d,b2a994cbc14bcc8f,b3057afa4c5a675e,b406a42dc058bb39,b5100de89f29b636,b538b54e99c67506,b55c8911dd4fe716,b5f532eafbdf3bc0,b704f294b4d8172b,ba54323eebc01ecd,ba65b3770fa96332,bae1b09a228ac4d5,bb1ac38d708fefb6,bb435992859037fd,bb4cd804e678a8c3,bb9760f0fe03e252,bc024fdc5f130184,bc5c4b562b24afa7,bd217e698ae2d01b,bd7f92f4cae74923,bec1bc62fecb551a,bf1ab0aa78c6215a,bfcda8cf9920cbb9,c2efdd2871f3a91d,c30dc7ec3d7748c2,c398f74ecf0c715d,c606ee040efa53b5,c74a9e86e69197c6,ca4f3f2381a18f16,cbc00691ff2df89c,ccc26cffe2d353ee,cd344907204caaa1,ce19d5ec9323d7ee,ce703db1bfe55973,ce88b79a933c23be,d0c75095c9ba5668,d1e2d45f214d22f0,d230b94ff590e554,d365756c4f640d99,d3a9b42d02643e67,d42daa8ca92fbf9a,d697e599f1324e03,d713a34181c10bb3,d783b7a04f0ea46c,d7bbefe5cba724f8,d84715061460992b,d84b670b26320e4f,d8715228ea6b8af5,da820d5f84affacc,dc588157cbbc3c74,dcfb8c8861aa1dfa,dd02515f87a718dc,dd47953270dc5d45,dd72e20b3c1244d4,ddb3b4a6730504b6,de6c67b8fa3110fd,de97035d346cbc86,e1d04aefb233054c,e300126e0c757675,e6e7d1310f6cfdae,e70a521e360b4570,e7629b02f11ebe6e,ea87e248c282f081,eb0d4d318cbbf70a,eb67431a471ff75f,eb99baa6c23059e0,ebe133cd206ec1a2,ebf3914ad178a3e9,ec8074d0b3a335a0,ecedfff1b43400be,ed3f5ee03257d4ea,eded2a058445e595,ef9f1d186340b431,f0584046cdb38487,f0588132335560cb,f0f75bbbacf978a4,f1dd9c1e9b1b3f88,f32075a99adc6886,f402c5851346a51c,f4c72b573507d9a2,f5f4111f87abb8b6,f79ec292f5c8d9ec,f80da5f06835f6fe,f8a7c59eafa44a3e,fa38add9ee68d521,fa8580d44ae641b1,fe50504c5fb07dea,ff955dc699b1897f,ffe16b3416c03481"
+  },
+  "nitroglycerin|sildenafil": {
+    "effect": "Concomitant use of Nitroglycerin in 5% Dextrose Injection with phosphodiesterase inhibitors (e.g. sildenafil, tadalafil, or vardenafil) can cause hypotension and is contraindicated (see Contraindications ).",
+    "mechanism": "DDI source label: avoid_hypotension",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_hypotension"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:7a2f55f970544726,857df1d85eab7d09"
+  },
+  "omeprazole|phenytoin": {
+    "effect": "Phenytoin Clinical Impact: Potential for increased exposure of phenytoin with concomitant omeprazole.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:5b38082e27960fa2,f1533a41c308db81"
+  },
+  "omeprazole|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:41cc022a81fdd74e"
+  },
+  "omeprazole|warfarin": {
+    "effect": "Heparin and Warfarin Clinical Impact: Increased INR and prothrombin time in patients receiving PPIs, including omeprazole, and warfarin concomitantly.",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:00cb89bfdc04716f,0142aa1cd2a1768f,020b9d74b2e2b9ad,0276b35f5a3db684,03a96fc0e53042d1,03e2ae49d4410f28,071a9d0d7e9db4e1,087f6038633e61f7,09ac1995ccc50dd1,09db81b84093d3da,0aeae10235aa1d2c,0c0a02dfa2010987,0cea439899c277d2,0e27b42f1c3127e4,0fc5296346d03526,0fc61279ab080a1d,103fd425c8bed1e4,10897febcb7b8139,1252cad3a9e70563,13a4a65a0da0b395,14194ab0abea0b68,1470e9b021a1b15d,173234cc2a531d1a,177a32c868c428c0,17fcc485faaa0a9c,1891918450ad77bb,18e0c0f41b42971a,1a33b2fdb8cd5502,1ddf0055cc7d5046,2086d2da1ac1076a,209686a0ecb0fdf9,213c8871cc2c4dbe,22433e4c38799bfa,23ebc2ef84c233bb,26b24c3dd8b7ea0e,29b06594b82b5c4c,2a134a28cd04e933,2ab585e36f7b6046,2b5e3bbac222f301,2f329470ec93e18e,31c01ffa28b8dba8,32531553555527f3,32ab411f1f51a295,32df85a18d64ad0f,33183712c5ecbfe9,337b99145f2ecc3c,33fa836915d4b190,343f5db6e9ec8055,357898219c223e4a,3a2949d6b82c8a57,3a87c1d2f10f4619,3aedba3cf10904fd,3afaa82db1fd70fe,3c89d843ae0b7f9b,3d363356ea81849c,3d59b1c7af36a294,3d8066362f9bcd3e,3f40fa623c8d00fe,3fd929ce2f455397,42d89724634398a2,4335e3bb13c80188,4335ff3b0ed42ec9,46c3e8f91332651d,46d76bd5f76808e6,470a6ea51cc47536,47ad1f583680b7ed,4a833da6c5113646,4b335826a60b310a,4e74f7d278109a45,4fca66eb2562499e,4fe1974741e6dbea,504e3fd1b3059d23,518f26e9b6f7c8c9,51dc16160d495295,51fab34523b683a8,53bd2085e622e89c,55b4db41f9a1893f,57102feb338d7cca,58be5484b4b0a1ef,5a7c132caf37ee9c,5afb8763edfd6fbb,5b90edbd722413e6,5bfe6d2ee8cf1d8b,5c11bcc61d0dddbf,5ccb54f2d13d656b,5d6ec12de4e68dfa,5f93e987c10c7ddb,609968e8bf7592e2,60c2bc779f91a9b2,6128707d8fcea05a,633b6201118969e0,6533513e15635f90,65eeab2bec007760,6602027b1473d0df,6728eee8848d1273,69b53a0316c7920c,6a1ce9c30158ab4a,6cb2dbf648db7dcf,6ced1517eafd65eb,6d258444c97f6351,6e166c782e7caae0,6e3ee4a9209a2115,6f013e58c6bc14f4,6f30745e4345b590,6fa8c30eb332a9b7,707a4fa136e42ff0,70de2550e716b9d1,7120737f287d76f8,7189abdca65aecab,71b0189fdc38a7da,71ed7ae22a3cacc9,72d01856c5c4836d,73627a4aeb969288,73b124bea1567587,740fc59f7918241b,74126c32756b1776,757d729b53f8f31a,75d485dfe4c95c57,78222110f172477e,78fb1e137e760189,7ad381db8ce25b93,7bde995b95c89638,7ca6bf6ef4111172,7d38555ab9af0801,7dcfc9b3d33663bf,7f1a15ddf749b905,81001849c10e8e49,813219bbcf1579d6,818d40ae5eaa2470,82204f9622aa044d,82bab88431126609,830e051c649da938,834a45a42d0ff860,840816eceadd9cff,8424d08f2c9094af,8514196b13e8f0a6,86686022190c0671,885ec12436484afb,8906265debfdd87f,89d9278cd9ee7bf9,8a0968473924e354,8b89e24ea3631430,8bbc6fc1bc4fb489,8bedba763424006b,8e0fc7534314e974,912d161e41deddf8,91940a5f456cceaf,91d2e9154465d8a5,935d5e81ca7392b9,93b3f87c73628dab,93b98525292ea1d1,94fa0b5e2db11169,96c61ffd013d73ed,99265213948929c4,9b271342614d75bc,9b61c73472a9d213,9d61e90dad374a1b,9f05063436f242fb,a07db16ded2d1ba2,a09ed4bb0cf3ec7a,a1b1be6cf88f3529,a1daf2381c754afd,a4454ca817ca0457,a461eb403bbf62a0,a4f8a275261ee78e,a5a4b8b395d4955e,a62c9663c5745794,a64765013af23042,a71860c8350b03d6,a7c88b5a45296a45,ab0ece9285f4c3cf,ab940198a6b1076d,aba955dfa0780f5c,accaed04dc8a6684,adb93979b82c4b5f,b0c68237209a059d,b0d52134f92ffde4,b151b06fc9b88c2c,b17bdce79151cbe4,b2b5bf051361b59f,b34f551d3828b0e9,b537531c5a24bb5d,b55ce082fc1cb0c0,b6213c2c83154b8d,b65cb8c09ea86326,b69271051a3c0ee9,b841fe979dc879c3,b9e210a99ece02df,ba10b14673abee9a,bbc94689b52c2b4d,bc843df4937ae101,bd9b69c9190c7883,c39aabd5ab0d32c4,c489cccb686ed0b9,c5b05cc0b2cd0ccd,c7059749144ebb50,c7545ab691bb9829,c79383cc2e2f24bd,ca547d7897ad46e4,cb05022245038246,cb1b4ae501fc1d09,cb50b4c5ed6e27cc,cc93b1e9213fc905,ce3ee4f97fcce59b,ceddce774b242000,cf0894c489c0aba3,d04cede570ea405d,d086cf9c5898518a,d0ea36e5279a49c2,d1376c08271d8735,d172e77ba99cd0c5,d3ca1041f9edfe8b,d626dc606a90bed3,da079ddd4eb4d50b,da94880945e7eca4,dcf476533b78b284,dd379387cf938727,dd4223965c16b5e9,dd5cb71a57b3076f,dd774fa7f7c920ec,def6d09e2b23434e,df92e6bf49d2a548,e0a00645057e3d93,e1a11d1a4b22181f,e1b8d9c28ea6ea44,e3fffec1498c172d,e55964acf1a03f23,e590385ab001538b,e7e07fb1d142d01b,e80a54bebc8527ba,e80eef0ba7c6c683,e8b76923ef257e4a,e8d7e28c1de65d6f,e9385c727ca3212c,e9f3fe2d6d4d223d,ea7350d5ad500fd0,eba7b7b26fb35171,ebc452a94ba13d3e,ec772e101cd662f3,ecea8ffd4ce36f72,eda6d084b6db46a5,ef1c05a84fe61cc9,efb0f72a25fd0363,effa534905241da2,f157e06e3c15fe64,f1cb929184dad3e6,f1dc267092404013,f3ea52b00de88d06,f5a2b3a1ab01a149,f73d674f1bc637b9,f78cc378d78f435b,faea0dc0f3034825,fdc4ba49c55f6942,fde320f450247135,fed88afdc6c3ed4d"
+  },
+  "pantoprazole|warfarin": {
+    "effect": "There have been postmarketing reports of increased INR and prothrombin time in patients receiving proton pump inhibitors, including pantoprazole sodium, and warfarin concomitantly.",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:1251703d67309029,39cc88b2db6d1efa,3b4007d4af569304,52c3c18bb0d36082,637753d1e2978e02,6e8e6c0ad81fab36,d7e45c8baaea7732,e5d5ea928c357dfa,f3bcfddd0340b8ea,f780b4f6652ca164"
+  },
+  "paracetamol|phenytoin": {
+    "effect": "Inducer of CYP3A4 The concomitant use of Hydrocodone Bitartrate and Acetaminophen Tablets and CYP3A4 inducers, such as rifampin, carbamazepine, and phenytoin, can decrease the plasma concentration of hydrocodone [see CLINICAL PHARMACOLOGY ], resulting in decreased efficacy or onset of a withdrawal syndrome in patients who have developed physical dependence to hydrocodone",
+    "mechanism": "DDI source label: decrease_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "decrease_drug_exposure",
+        "increase_respiratory_depression",
+        "increase_serotonin_syndrome"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:00c88e861e85635b,021591a7949675da,02be33958d6a9a34,02fc93c19dac45d8,0313a7fb4feda0b6,04c44febbfea8bd2,05b889c46cb7f199,05bf3f12768f41a4,06e9e995f6afde74,080dd61c1a17862a,08fb5faf4dec2ecd,0950af79553b964d,09c215ba3403e81f,0c1978c54c7ce650,0c246cfb10abc434,0c2994faa6be0a56,0c3e189f05ac93bb,0c42c5329f650977,0c4bf0e27717f45d,0cfbf3a0192f2729,0e3a53a1a1df3153,0e995fe069636e25,0ef6a6ac33e0301d,0f0ce50cc5c6fa38,0f7f6accaf45dc3f,102bdd0e8f4cf233,1365d2ece68fecea,13cdb00902152ef5,142886646422e30e,15ed65e8385e4778,160da7bdc2f7b6cf,1615fb4aceafc767,179f11070eeaae44,18c607651d4c9e0c,1bb11d7fbab5032e,1fad0adaca43c0f1,1ff892f6a05cd6c1,20c19d0be1d84f15,20e12c3e93ee509e,229e22631b81e7f4,23a939c184bb2294,242a5fb7359eb20c,26aa1fc3fb92d738,2981762000ce04d5,298628387d08702e,2c12b9af60e99fc5,2cf371d2a5031d50,32aeb8eb8a96995d,32cbe8e7450fb2f3,34cf83284d12f7f1,352b7a8059df5852,369aa6eae86b56cf,371ab6380c908890,38f0e65fe97aa85b,398b0e500286a294,399a6d285353618e,39a8604fc65e688b,3def0bfb9568a22d,3ed17bc1c90bafcf,3f5ff6d4253bfaa4,422c2e8cf26e546e,4282c15bc10bc572,42b21c754fe7347e,44012f52f26420b2,450649992381afe6,4578668ff578f0db,47ff2914e93fca78,48bf3de40d832577,49321881819b9f4b,4a0679691f02d5f3,4faad13385612773,50515b6ab1810426,50ef4b9501164fe2,52e0cb44cb5c0933,52e6ab06f67321ae,53b6631abbc9ea2e,53eb440d572b9053,552c86ed2be0f8e7,568d39650545b245,5767e4aed0c5b774,57d8a7cfc745d717,58192ea359a0e36b,583292732f32d7f4,58919dd3890cf64e,58d909170de41c2e,5ac72a45ee98cbcd,5b1486f7f67595fc,5d28087f98eb5f61,5e6df08c6e812101,5ed5d0affa7f0d69,5fc655fdfd2591b1,611e5be4dbb354e8,61308f566006ab2b,6360f41ccd03a5a1,643c78f5f702b4f8,65c61e8dff07696e,663107984fa3d7a4,698968d04cb727d1,6ad8287ed7c97b44,6bcff3557c15a299,6cf3c248dc002c82,7012e7a316c32b8e,705d3f94d13ef3e1,70c4156eeb221493,7306b6571b4ab117,73f3c4fc6604c33c,74793e173841debb,76ae1823862727d1,77ff87d661dfa50d,7a248d9dc5ae034d,7a93429c2e504040,7d079db49ad6aa1a,7d19aa975b98cfa2,7da2f8429a09674c,7f56b28367a4638d,7f68e717928bf3c7,8096542f09a28c73,80d8b51c84fc9ce5,81a702520062ef86,81c65f978ed3ef8f,844a69d79e7aab83,85997f7c148631d0,89399375f4aad389,899c1e5de6a4cac4,8b246caa8b400d1b,8b516286874878a5,8b8e2deecd7d0da7,8d678701333a995a,8db187634cd46acf,8dc9b9649034ee79,90506f602a38213f,906a96707eb90b48,92fd0df927a534bd,93f7ca6d6114e64e,97761ab21ea9ac4f,988e752430157968,9aa92cc9d3199bc9,9b360b817084fbb4,9c369b1199654f2e,9d150a97d374a9e4,9e17f94fcd06df0b,9e494abb31019e6c,9f9bed7730445419,a0c43fd49335ed55,a163861fb4a47296,a23ba3be7ce2d8ca,a29bef45f1adb333,a3137bcd530425c8,a3889ce685bff7c1,a3e961c4bef45dcb,a45255cfcccde32a,a4b4cefcd3306fb7,a68e52b07d88fb84,a99f932dad70b154,a9e2f597acc5db5b,aa6f5b00cb8a4e97,abfc7c767332f6b7,ad99ffde252f1852,ae85df58b0c80702,af08a61c5f1b37ca,af5524e6a2719812,affcdfe8d6ae1b6c,b016b6274d5565c0,b07f1749f9f07111,b0d86305e399bbea,b1b2cffe6d25a443,b1eadd115cc4a197,b21039c9d4ae8316,b5de5e036dfe49cf,bb2fdfc471724492,bb637150a5273819,bbe02d0dfd8b03be,bd6b46b0a73fa6b6,be0b96bbc36d9c65,be198cb7cff24a7e,bf134a5a6f2e491d,c085c7103a72964f,c08b49e0125a950f,c0a959edc3ef5d00,c1ea6cb3baf87e3e,c2980fca85ffb0aa,c2b108037c921783,c4d5f5b5c89ad612,c7a3527e6e5d8100,c960ace7a426d2ec,cda723a4b71a700e,ceb455d8022a325c,cf2deaa6fd279df3,cf6b3a8d19d4b048,cfbd741f49e8d5b4,d1cec710ed95dc13,d2b6244088c88f53,d2e423b206534328,d38a7f704079a999,d3939ca1dcf428a6,d3d9a238b02f038d,d4ea7d269947d860,d5527fd503aa3459,d5551c634a3b3d6f,d7662e7aa247c4f3,d9547105fb160ade,d98000cc3462c303,da389b9d9a0e036a,da9b771bd8b4d109,dec14c7b4f1794a3,df5db2c7d2029ff3,dfc3e239bb08d47f,e05b89fd0b1a79c9,e3e687a864fe91d3,e562ad70e8086987,e612bd17bd5ab541,e6dec7aac5228309,e844a17795aadaa0,e8ecdb7f1a4bcd4c,e8fc2f65ef557266,e9a861348fafb88c,ea5660faf9a95d99,eb2a354fa348e2a9,ec7b8d10da4b6f59,ec8b85d4c1891a82,f16b7e3e1ee1a7d8,f2d5abd602f57e42,f53c07f6cd88303b,f73f29cac9359974,f7926d380e1a2afe,f7ee63b1732dbcd6,f8370e3ef1a22c4e,f8cf191ce25ce0d6,f9ea32ed55dc099c,fabe1376e43b021e,fbd24379dfb3b0b8,fc09f3345706e2ed"
+  },
+  "paracetamol|tramadol": {
+    "effect": "Administration of CYP3A4 inhibitors, such as ketoconazole and erythromycin, or inducers, such as rifampin and St. John's Wort, with Tramadol HCl 37.5 mg/Acetaminophen 325 mg may affect the metabolism of tramadol, leading to altered tramadol exposure.",
+    "mechanism": "DDI source label: avoid_seizure_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_seizure_risk",
+        "bleeding_risk",
+        "cns_depression",
+        "decrease_drug_exposure",
+        "drug_exposure",
+        "increase_drug_exposure",
+        "increase_respiratory_depression",
+        "increase_serotonin_syndrome",
+        "respiratory_depression",
+        "risk_serotonin_syndrome",
+        "serotonin_syndrome"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:011bdef03d300634,01a5efcc2e48bdca,01bd1ebc73caf098,02e06293be05e2f0,0312af172e57c298,03dca6d51e1a32e5,03f21ba02884a132,046bbbf644040eca,051098abe81e065d,06250d01eff650db,079f7a1b146b6081,07d8409e56f0fff2,080c183e11bea3a6,08e049787e4505e6,09444cf8653e6d9b,0965abe146df88a9,0a6284feadc04945,0b14da3fe675aca1,0c21fd8ed4ce29c2,0c9e8a6465583227,0d47c8b941ac3818,0ed62f042a8674f2,12d569976610cca4,12f4f637c4aba945,1459c8d2303e9ec7,14a35b7b79c5ea03,152989e66607d987,158835f10648bc1d,15b3e353156339ab,16631d86bc8392a4,16caf61998376165,1753417cead3b37c,175e4977c4d812c0,18df2406c35ad7d0,191d66dd42fd111d,195dd5b7ac8add9e,1a054c1e78d04b99,1a09da4b32c51a13,1aafe9f63f96dba8,1ae6b44c0d0ffe70,1d9013d0e51878f2,1dad61ebc6594ba5,1e4319642304b926,1e4468cbea1414e6,1e727382ed38f3d0,1f9188232992393e,1f9f4aca7bc22848,1ff582be922c2e0c,2024142662bd82be,22c88337b73ed375,246f64832e4bc99e,24eda054c43cc79d,25fddf0a92490e05,26499ea1cfc6fbb4,26ad52184d6459aa,28f917678716e720,2a2fc4de99212b18,2ab3b48543ccc88f,2aff6084393f8743,2d5189017a1671e3,303daaedce042bc8,309c12ad6f9d7caa,3163123321ed5e74,33b85cd2132b3b72,37fb6f805aecd63f,3a767565c00ac8c3,3ac97486b77e3120,3ad00a410d2cc86c,3be0c974a9109896,3dff1bbd9d7f6269,3e150ffa7b05fbcd,3eaa1de124499329,3f154fecd644b43a,3f36b0e69bf9d8e1,3fb16de7bc2df909,4083d532c06622c4,40ba1001e06f7388,40d69f942b495950,41af03885f1144d0,4298e2b9df8f837a,42adb0f311b159d5,42c060e32aad11ac,42fbba8d50b7cb2d,449fb7f8d6ed6dcc,44af3a5598e76a7c,46d3517d6ee17643,46d49cdc95825535,499f9e27666f741d,4c6756d705d91cf5,4cbf3fc2b133762b,4ced5c53ac449029,50857487211e4623,516cd178e2838765,51843d9f391d6266,536bf20c5e8e5517,53e4ba2b6b1599cd,5404f3b566a5a590,548dda5d8f050f06,54971ee170f1138d,571d833965fadd04,571e4495d57298a3,57b9c18c30abaa54,5811b7a222644b1d,591bddcf1a453e48,5a5c04d293622bd9,5bbd134b2bd86edf,5c6150d49e7e94ea,5ccc33a3d874fe6d,5e7bb287de6a5db2,5e7da6b9aa10794e,5f532d4ca179fe14,6100b0f6ddac5669,620bcb0f1b316eda,625ae44bc904a9bd,627f2e5f675a1d63,644e3005223c8840,64701bef6b9b789c,64a683d66839b0b3,656bb84ddfe7bdbf,669de920e70babe8,67cdebfe95f4d7da,67f2ff84fb60e1eb,6bfecf25ef8c271b,6c152ecefcc18db2,6c3fd4a25db70996,6c4e14fb3bb89d97,6d2ec22bed28aea5,6f6adaaa07bff861,6fec6090b62202e7,707e751725967f80,70a67149eed9474d,7282b4146c9cbfe1,75c7cda4c13250ae,765c808d5672cb06,766ac76ebb54b440,768a8ad11fcc7897,7705aba0ae3942dc,77d1d7a4ba8b307d,77ddb6ee977a2601,782dcc8e26d5cdc5,79cb7f1b4e838bca,7a24a7dcca4c5adb,7cdd3ae4297aae70,7da2d150eae39506,7dfc31bc989c9ab9,7ec15ddbf9eca7b7,827c124ec1d8abe4,82e61b436f6128d1,83a1f1d2a9b47494,84f841c13073ed87,8612ebd2fa27bea8,86a1acca8b365da9,8755a1f3e2b77ce7,87794dededcc5cad,88274fb49039b4f1,88ac26de49c09c0e,8911c6ddb9455d46,89846580bdaccd9b,8aafe6b451d60262,8ceb7caad687c2c4,8d20c7fc4cc243a3,8eba5c737596435f,90226405e7112784,914b5c534af658c0,91e7c586cf8b35d2,975a1026bdf6a389,97f37bdaa9909530,98ee30ae068e0e4c,994612b983fa3f04,995c840c041588eb,9c1499c666bc22b1,9c2d39800ef334f1,a10365763d769760,a1312c5bfd9ca520,a14d4c307a2e046b,a1e5ac6549db835c,a2a2577b99454ebe,a8245bc6071eb3bc,a86710ed8b9dbd7b,a8ea90c800331fce,a90c84dc5977eb54,a945c44c6f4781fb,aad7c64e0dcd037e,ab0a8e5295e93f8d,ab3712c44db53b5e,ac82a8542937d090,aeb598f7932d5ca3,aee7fc7ebac1ee56,af53c07128be7a82,b01aec74dd55f95f,b1b910ec71b6f13f,b1d0bfe07618867c,b28eaa5644b36411,b2b3cd3517c31d66,b3198e61dddfb9fc,b36021223ce51d7e,b3c921ff0d800ddc,b56248a49b7a78ee,b6ece0ed48d92541,bb421620f5c2cb83,bb95da6ed17885fd,be576f11d29c9f80,c04900142f490198,c07b29f55c7877cc,c113a3438d13306c,c2f313981a81d67a,c2ffdfba5fa099b8,c6b081d6ccfa3447,c81723767817326f,c872402b06222e93,c920a60bb125b57f,c999b23ea4667199,c9e2b435aa9cfd62,caa3cb0039492e23,cb29680d92a3cd73,cb5910485d87bdc9,cc8f4cee2434009c,ce112bbb27d130a8,ce6931735f5ad321,d01cfab760d47926,d16fa2c5edc31dc7,d1bf12bc7956cba8,d286be7c3c8b19bb,d2e8912769540fcb,d4f60ad44deb8c2e,d5171d0be44fea10,d575debc02bb759e,d72326df2d6f22cd,d85cfa66db978947,d9db42ac9b2e4db4,da0687f1817bcbbe,da3b4556ecce08e6,dbe6953d59e83742,dd1ef365ba9950d8,ddc42c082c616209,dfaae404ff3a6874,dfee790ebb1c4107,e002d32e2ce55486,e0832fe5af65885d,e10e1eb0dd3a984a,e1b02bad373aab77,e3d1a995d81c06c7,e468303b009e752e,e4a1a28531c64a0d,e68d25031542bf67,e6acb36613497bd3,e74d209ac7a4b1ec,e8439f40a22c9a76,e8be933c54d50980,e8e6d479b5aceeb8,e97a726c5149478e,eb46e33705080c55,edc18b41bd5ab204,eddf61adbe85333b,efbd8d07b50e1ce9,f026c4e83f5a51a7,f0df6dfeae6f0760,f18dc1765b7eddae,f306c378ef1206a2,f38b7d84daada4a0,f5605baf90f176cc,f5eef7cadf13350d,f6276738be87f599,f706b5182147ae33,f7af59eebe011154,f9553c31389e014f,f9da455d60254aca,fabfda091811312d,fbeb182d00f269f7,fbfd58fafee255bb,fc1635bf98fe9191,fd0b7eda0fc82645,fd0e6951335c00a3"
   },
   "paracetamol|warfarin": {
-    "severity": "moderate",
-    "mechanism": "prolonged high-dose paracetamol may inhibit warfarin metabolism or affect clotting factor synthesis",
     "effect": "gradual increase in INR and bleeding risk with prolonged use of high-dose paracetamol",
+    "mechanism": "prolonged high-dose paracetamol may inhibit warfarin metabolism or affect clotting factor synthesis",
     "recommendation": "limit paracetamol dose and monitor INR closely for patients on chronic therapy",
+    "severity": "moderate",
     "source_id": "interactions.json"
+  },
+  "phenytoin|rivaroxaban": {
+    "effect": "Warfarin Increased and decreased PT/INR responses have been reported when phenytoin is coadministered with warfarin Other Corticosteroids, doxycycline, estrogens, furosemide, oral contraceptives, paroxetine, quinidine, rifampin, sertraline, theophylline, and vitamin D Drugs whose level is decreased by phenytoin Anticoagulants Apixaban, dabigatran, edoxaban, rivaroxaban Antiepileptic drugs The effect of phenytoin on phenobarbital, valproic acid and sodium valproate serum levels is unpredictable",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:025350af97afda1a,2cdcce9092e191d8,312b98f463534d1c,4c8123930ad69d6e,59fb5f7c494f1bf0,61d5e33a15fe51c0,b627d5ee37805d54,cf487b7c41d7000f,e40c8750b0314dce,f3e1bcab6e1dfffe,f791766ee0519865"
+  },
+  "phenytoin|sertraline": {
+    "effect": "Warfarin Increased and decreased PT/INR responses have been reported when phenytoin is coadministered with warfarin Other Corticosteroids, doxycycline, estrogens, furosemide, oral contraceptives, paroxetine, quinidine, rifampin, sertraline, theophylline, and vitamin D Drugs whose level is decreased by phenytoin Anticoagulants Apixaban, dabigatran, edoxaban, rivaroxaban Antiepileptic drugs The effect of phenytoin on phenobarbital, valproic acid and sodium valproate serum levels is unpredictable",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:0c3484c565ff3b66,1976d3775489998d,24f983ee82e56c35,693b567df941a1a3,91947678689df834,b363236f5231ea15,c611e437aa010145,ce9355816960bd03,d31d562abd205205,d92903395226da4e,dc71c9572433e344,fd4995da79a72904,ffeb9de47b4d39af"
+  },
+  "phenytoin|theophylline": {
+    "effect": "Warfarin Increased and decreased PT/INR responses have been reported when phenytoin is coadministered with warfarin Other Corticosteroids, doxycycline, estrogens, furosemide, oral contraceptives, paroxetine, quinidine, rifampin, sertraline, theophylline, and vitamin D Drugs whose level is decreased by phenytoin Anticoagulants Apixaban, dabigatran, edoxaban, rivaroxaban Antiepileptic drugs The effect of phenytoin on phenobarbital, valproic acid and sodium valproate serum levels is unpredictable",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:03a5d7654015d696,2d1ef5a99e052191,61b98565f6eaa96e,6aa7bc6d4577ecd8,6cdb15ffbdb370ea,824971a473346d66,ac603532ed10e4aa,b226454bfc95b673,c70408fc7fdb89d5,de82e39fef6f35d2,f14bd3a739b83681,f2de44cc4b9f8790,fdd35e4514a24caf"
+  },
+  "phenytoin|warfarin": {
+    "effect": "Warfarin Increased and decreased PT/INR responses have been reported when phenytoin is coadministered with warfarin Other Corticosteroids, doxycycline, estrogens, furosemide, oral contraceptives, paroxetine, quinidine, rifampin, sertraline, theophylline, and vitamin D Drugs whose level is decreased by phenytoin Anticoagulants Apixaban, dabigatran, edoxaban, rivaroxaban Antiepileptic drugs The effect of phenytoin on phenobarbital, valproic acid and sodium valproate serum levels is unpredictable",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:59b68147c67103f2,6bc9d35d27e89ce9,97851b7620bee2be,a7859a58b17df57d,a98a4069a0a568a2,b647c14eb887bfee,c5d95014443b4160,d449b64ca467fbc1,e1ed37189c53b98f,e51ae1f65efab6ec,e688514e9d613111,fddc12db682431c9,fea38dd259826ab8"
+  },
+  "prasugrel|warfarin": {
+    "effect": "Co-administration of prasugrel and warfarin increases the risk of bleeding [see Warnings and Precautions (5.1) and Clinical Pharmacology (12.3) ] .",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:037a51535649321c,21d3c5308756ced2,300fc4f8a4bfd777,40d50b3b75dbf2cc,59f87a305bf8bd0b,860ca289dffd15d3,894cf18e00a82551,8a9c6bac5bcea763,afb1a09ab89c79c4,b656b850baaff01a,c0f87ff7fc1c3d28,c54ba97b7b4d98c2,cebd6812cad1e652,e0ea2346976778d6"
+  },
+  "prednisolone|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:98b0427000ae9293"
+  },
+  "ramipril|telmisartan": {
+    "effect": "Ramipril and Ramiprilat : Co-administration of telmisartan 80 mg once daily and ramipril 10 mg once daily to healthy subjects increases steady-state C max and AUC of ramipril 2.3 and 2.1 fold, respectively, and C max and AUC of ramiprilat 2.4 and 1.5 fold, respectively.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:3316a46880bce1af,3d3a7b11a3707be6,530835b691f73747,5e5fec1dc9119bf0,61fb3403d217affe,620cd56717bcd64f,6c0457a658759878,6d6ca83b2078c338,75cf227d75565767,793fb054d2fd9c49,7ab6e3502aff1bb9,7b9c4c0bf114cfd6,7db5c7967dbd72a1,8f2ddb0b7602e87c,923da6fba60164ae,ab9561d71c7fac03,acb7cd885bea718b,e0762dc8c8a0a9ca,e5a9224b1a7e054e,ef588741a46dfb62"
+  },
+  "ranitidine|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:a8c742a76fb40dbf"
+  },
+  "ranitidine|warfarin": {
+    "effect": "However, in human pharmacokinetic studies with dosages of ranitidine up to 400 mg per day, no interaction occurred; ranitidine had no effect on warfarin clearance or prothrombin time.",
+    "mechanism": "DDI source label: bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "bleeding_risk",
+        "drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:06b4b273cda18b84,0dc9e08f17018bac,28de2e3e602c12e8,316f625bdd5f525c,49dd694205ceb915,4c227c12c83e5320,58da04ef0f843b61,5f7dde3688032bab,8d29c6cc4faa8149,8d43ca0d312e7e39,9c4dd4192f2f531d,9e66b428569c1a6b,a82427873bf5ded7,a8840dc115beabef,b1f7cc0ec714d917,b30a5578ea9889c7,b769350ba786766a,bdcd7ed340c2d691,c6e247a74fdcb16e,cae844811db63a14,f3d356c0df14be10,f9473139dae4240d"
+  },
+  "rosuvastatin|warfarin": {
+    "effect": "Table 7: Rosuvastatin Effects on Other Drugs Warfarin Clinical Impact: Rosuvastatin significantly increased the INR in patients receiving warfarin",
+    "mechanism": "DDI source label: increase_bleeding_risk",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_bleeding_risk"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:05f28b334ea13dca,072ba385e3fafcd3,09abb640444dea3d,0a0599e6bb0134e9,0b58b7fb594748d7,0c3c17dd2e243f98,15a25ba68f2beab2,164e2ed8afa3815a,22f7bc04f113ad1d,30047e67f815f2e2,3c930c892b98fafa,42f87e9e4374b312,53e5d099f3d3a35b,5606ca1abe92216c,5ec9111e23e97845,61f60b7ad9a0b717,695f53f26e904d7f,6b779cb43eb9f4cc,8a56b434b413654f,959c0eea6a551525,aa6e3ac9b7253110,b2f2c88085732e3f,b4824229ef4fa953,bf9917413784c006,c21c6a32f9f2e06a,c695ab8d81624ca9,d404c71d5b979ee3,d4f640f7c35470fc,dd8c8f73ad6a7861,e12d1304693d5c1e,f3411ffca946a871,f640da932bf9e587,fb05e8b6ef30aa37"
+  },
+  "salbutamol|theophylline": {
+    "effect": "albuterol, diltiazem medroxyprogesterone roxithromycin systemic and inhaled dirithromycin methylprednisolone sorbitol amoxicillin enflurane metronidazole (purgative doses ampicillin, famotidine metoprolol do not inhibit with or without felodipine nadolol theophylline sulbactam finasteride nifedipine absorption) atenolol hydrocortisone nizatidine sucralfate azithromycin isoflurane norfloxacin terbutaline, systemic caffeine, isoniazid ofloxacin terfenadine dietary ingestion isradipine omeprazole tetracycline cefaclor influenza vaccine prednisone, tocainide co-trimoxazole ketoconazole prednisolone (trimethoprim and lomefloxacin ranitidine sulfamethoxazole) mebendazole rifabutin The Effect of Other Drugs on Theophylline Serum Concentration Measurements: Most serum theophylline assays in clinical use are immunoassays which are specific for theophylline.",
+    "mechanism": "DDI source label: avoid_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "avoid_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:d436a0fcba955fb1"
+  },
+  "sertraline|tramadol": {
+    "effect": "Based on the mechanism of action of SNRIs and SSRIs, including sertraline, and the potential for serotonin syndrome, caution is advised when SNRIs and SSRIs, including sertraline, are coadministered with other drugs that may affect the serotonergic neutrotransmitter systems, such as triptans, linezolid (an antibiotic which is a reversible non-selective MAOI), lithium, tramadol, or St. John's Wort (see WARNINGS-Serotonin Syndrome ).",
+    "mechanism": "DDI source label: serotonin_syndrome",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "serotonin_syndrome"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
+    "severity": "high",
+    "source_id": "DDI_2026:49846fb9d993de3e"
   },
   "simvastatin|clarithromycin": {
-    "severity": "high",
-    "mechanism": "CYP3A4 inhibition by clarithromycin leading to increased simvastatin concentration",
     "effect": "high risk of myopathy and rhabdomyolysis",
+    "mechanism": "CYP3A4 inhibition by clarithromycin leading to increased simvastatin concentration",
     "recommendation": "contraindicated; temporarily hold simvastatin or use alternative antibiotic",
+    "severity": "high",
     "source_id": "interactions.json"
   },
-  "warfarin|ibuprofen": {
+  "spironolactone|torsemide": {
+    "effect": "In healthy subjects, coadministration of torsemide was associated with significant reduction in the renal clearance of spironolactone, with corresponding increases in the AUC.",
+    "mechanism": "DDI source label: increase_drug_exposure",
+    "provenance": {
+      "dataset": "DDI_2026_final_data_files",
+      "interaction_labels": [
+        "increase_drug_exposure"
+      ]
+    },
+    "recommendation": "Unverified interaction severity; pharmacist review required.",
     "severity": "high",
-    "mechanism": "platelet inhibition by ibuprofen and anticoagulation by warfarin",
+    "source_id": "DDI_2026:acfe1e16d63c6d91,d93dca62d650adb5,f3c36a1dcc55fb4b"
+  },
+  "warfarin|ibuprofen": {
     "effect": "increased gastrointestinal and systemic bleeding risk",
+    "mechanism": "platelet inhibition by ibuprofen and anticoagulation by warfarin",
     "recommendation": "avoid combination; use alternative analgesics like paracetamol",
+    "severity": "high",
     "source_id": "interactions.json"
   }
 }

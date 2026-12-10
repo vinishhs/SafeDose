@@ -16,4 +16,7 @@ def compute_safety(
     if has_moderate_interaction or dosage_issues or allergy_alerts:
         return "caution"
 
+    if unknowns:
+        return "unknown"
+
     return "safe"

@@ -1,4 +1,5 @@
 import re
+import math
 from typing import List, Optional
 
 from backend.models.schemas import DosageIssue, NormalizedDrug, UnknownItem
@@ -72,7 +73,7 @@ def parse_mg_per_day(dosage_text: Optional[str], frequency_text: Optional[str]) 
     """Convert dosage_text + frequency_text into a total mg/day figure.
 
     Supports mg and g units; supports all frequency forms in FREQUENCY_MULTIPLIERS.
-    Returns None only when the dosage value itself cannot be parsed.
+    Returns None when dosage or frequency is missing or cannot be parsed.
     """
     if not dosage_text:
         return None
@@ -89,8 +90,7 @@ def parse_mg_per_day(dosage_text: Optional[str], frequency_text: Optional[str]) 
 
     multiplier = _parse_frequency(combined)
     if multiplier is None:
-        # No frequency found — assume once daily as the safe default
-        multiplier = 1.0
+        return None
 
     return dose_mg * multiplier
 
@@ -101,12 +101,6 @@ def check_dosage(drugs: List[NormalizedDrug], age_category: str) -> tuple[List[D
     rules = load_dosage_rules()
 
     for drug in drugs:
-        # Skip dosage parsing for current medications lacking dosage/frequency info
-        if drug.source == "current_medications" and (not drug.dosage_text or not drug.frequency_text):
-            drug.mg_per_day = None
-            # Do not emit a dosage_parse unknown; continue to next drug for interaction/allergy checks
-            continue
-
         drug_rules = rules.get(drug.normalized_name)
         if not isinstance(drug_rules, dict):
             unknowns.append(
@@ -136,6 +130,28 @@ def check_dosage(drugs: List[NormalizedDrug], age_category: str) -> tuple[List[D
                 )
                 continue
 
+        minimum, maximum = category_rule.get("min"), category_rule.get("max")
+        numeric_bounds = (
+            isinstance(minimum, (int, float)) and not isinstance(minimum, bool) and math.isfinite(minimum)
+            and isinstance(maximum, (int, float)) and not isinstance(maximum, bool) and math.isfinite(maximum)
+            and minimum <= maximum
+        )
+        if category_rule.get("status") == "unverified" or not numeric_bounds:
+            unknowns.append(
+                UnknownItem(
+                    type="dosage_range",
+                    value=f"{drug.normalized_name}:{age_category}",
+                    reason="Age-specific dose bounds are unverified or incomplete; pharmacist review is required.",
+                    source=str(category_rule.get("source_id", "dosage_rules.json")),
+                )
+            )
+            continue
+
+        # Current medications without a stated dose still participate in other safety checks.
+        if drug.source in {"current_medications", "current_medication"} and (not drug.dosage_text or not drug.frequency_text):
+            drug.mg_per_day = None
+            continue
+
         parsed = parse_mg_per_day(drug.dosage_text, drug.frequency_text)
         drug.mg_per_day = parsed
         if parsed is None:
@@ -153,22 +169,11 @@ def check_dosage(drugs: List[NormalizedDrug], age_category: str) -> tuple[List[D
             )
             continue
 
-        min_dose = category_rule.get("min")
-        max_dose = category_rule.get("max")
+        min_dose = minimum
+        max_dose = maximum
         source_id = category_rule.get("source_id", "dosage_rules.json")
         overdose_severity = category_rule.get("overdose_severity", "high")
         underdose_severity = category_rule.get("underdose_severity", "moderate")
-
-        if min_dose is None or max_dose is None:
-            unknowns.append(
-                UnknownItem(
-                    type="dosage_range",
-                    value=f"{drug.normalized_name}:{age_category}",
-                    reason="Dosage rule is missing min or max.",
-                    source="dosage_rules.json",
-                )
-            )
-            continue
 
         if parsed < float(min_dose):
             issues.append(
